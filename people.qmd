@@ -1,5 +1,7 @@
 ---
 title: "Our Team"
+listing:
+  contents: people
+  type: grid
+  fields: [title, role, email]
 ---
-
-Meet the team behind the spinal studies research group at RJAH.
