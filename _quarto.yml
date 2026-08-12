@@ -1,6 +1,5 @@
 project:
   type: website
-
 website:
   title: "Website_OSKOR"
   navbar:
@@ -9,7 +8,8 @@ website:
         text: Home
       - href: about.qmd
         text: About
-
+      - href: people.qmd
+        text: People
 format:
   html:
     theme:
@@ -17,6 +17,4 @@ format:
       - brand
     css: styles.css
     toc: true
-
 editor: visual
-
