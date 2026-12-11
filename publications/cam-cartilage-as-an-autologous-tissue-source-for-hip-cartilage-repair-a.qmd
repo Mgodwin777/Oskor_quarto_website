@@ -1,0 +1,25 @@
+---
+title: "Cam cartilage as an autologous tissue source for hip cartilage repair and joint preservation"
+date: '2026-11-20'
+author:
+- Benjamin E Woodhouse
+- Charlotte H Hulme
+- Rajpal Nandra
+- Helen S McCarthy
+- Jade Perry
+- Geraint E R Thomas
+- Karina T Wright
+categories:
+- Journal article
+title-block-banner: false
+venue: 'Journal of Hip Preservation Surgery'
+description: 'Journal of Hip Preservation Surgery'
+---
+
+*Journal of Hip Preservation Surgery*
+
+[DOI: 10.1093/jhps/hnag056](https://doi.org/10.1093/jhps/hnag056){.btn .btn-outline-primary .btn-sm}
+
+## Summary
+
+This study compared cartilage from the cam and non-cam regions of the same femoral head in young adults undergoing hip replacement. Although cam cartilage looked more degenerate, its histology, cell viability and function were broadly similar to non-cam cartilage. This supports exploring cartilage that is normally discarded during cam resection as a source of tissue and cells for repairing hip cartilage.

@@ -1,0 +1,14 @@
+---
+title: "OsKOR at the BOA Annual Congress 2026"
+date: '2026-09-23'
+description: "Professor Karina Wright co-chaired a BORS session on hip preservation, with talks from Ben Woodhouse and Mr Rajpal Nandra."
+---
+
+The British Orthopaedic Research Society (BORS) hosted a specialist session at the **British Orthopaedic Association (BOA) Annual Congress 2026** in London: *"Regenerative and Preservative Surgery in the Young Adult Hip: What's New?"*
+
+The session was co-chaired by BORS President [Professor Karina Wright](../people/karina_wright.qmd) and Professor Geraint Thomas, and brought together clinical and laboratory perspectives on joint preservation in the hip:
+
+- **Mr Callum McBryde** (Royal Orthopaedic Hospital): osteochondral autograft transfer in the young adult hip
+- **Mr Tony Andrade** (Royal Berkshire NHS Foundation Trust): reconstructing the acetabular labrum
+- **Mr Rajpal Nandra** (RJAH): clinical experience with minced cartilage repair in the hip
+- **[Ben Woodhouse](../people/2024-10-10-ben-woodhouse.qmd)** (Keele University / RJAH): the promise of minced cartilage repair in the hip, from an in-vitro perspective

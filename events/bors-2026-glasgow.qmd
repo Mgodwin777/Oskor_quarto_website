@@ -1,0 +1,15 @@
+---
+title: "OsKOR at BORS 2026 in Glasgow, and a New Investigator Award"
+date: '2026-09-10'
+description: "Three OsKOR talks at the British Orthopaedic Research Society meeting, and a New Investigator Award for Ben Woodhouse."
+---
+
+OsKOR was well represented at the **British Orthopaedic Research Society (BORS) Annual Meeting 2026** in Glasgow:
+
+- **[Yumna Ladha](../people/Yumna_Ladha.qmd)**: *Integrated lipidomic and metabolomic profiling reveals stage-dependent changes and metabolic signatures associated with clinical response following autologous chondrocyte implantation*
+- **[Tomas Link](../people/Tomas_Link.qmd)**: *Impact of international transport on clinical osteochondral allograft viability and integrity: a controlled comparison*
+- **[Ben Woodhouse](../people/2024-10-10-ben-woodhouse.qmd)**: *Cam deformity cartilage as a regenerative cell source: biological characterisation and evaluation of arthroscopic harvest techniques*. Ben also presented a poster on a custom macro for quantitative histological image analysis.
+
+Congratulations to Ben, who received the **New Investigator Award** for his podium presentation.
+
+We look forward to BORS 2027 in London.

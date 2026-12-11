@@ -1,0 +1,26 @@
+---
+title: "A Systematic Review and Meta-Analysis of Regenerative Therapies for Hip Cartilage Lesions and Their Outcomes"
+date: '2026-07-24'
+author:
+- Ben Woodhouse
+- Ravi Patel
+- Charlotte Hulme
+- Jan-Herman Kuiper
+- Larissa Rix
+- Rajpal Nandra
+- Karina Wright
+- Geraint Thomas
+categories:
+- Journal article
+title-block-banner: false
+venue: 'HIP International'
+description: 'HIP International'
+---
+
+*HIP International*
+
+[DOI: 10.1177/11207000261460814](https://doi.org/10.1177/11207000261460814){.btn .btn-outline-primary .btn-sm}
+
+## Summary
+
+This systematic review and meta-analysis pools evidence from 27 studies and more than 1,000 patients treated with regenerative therapies for hip cartilage lesions. It brings together results across a wide range of techniques, identifies factors associated with outcomes and sets out priorities for future research.

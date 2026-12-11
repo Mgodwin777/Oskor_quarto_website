@@ -1,0 +1,25 @@
+---
+title: "Ten year follow-up of a randomized trial of autologous chondrocyte implantation versus alternative forms of surgical cartilage management in the knee"
+date: '2026-08-01'
+author:
+- Martyn Snow
+- Lee Middleton
+- Samir Mehta
+- Andrew Roberts
+- James Richardson
+- Jan Herman Kuiper
+- ACTIVE trial group
+categories:
+- Journal article
+title-block-banner: false
+venue: 'Osteoarthritis and Cartilage'
+description: 'Osteoarthritis and Cartilage'
+---
+
+*Osteoarthritis and Cartilage*
+
+[DOI: 10.1016/j.joca.2026.03.112](https://doi.org/10.1016/j.joca.2026.03.112){.btn .btn-outline-primary .btn-sm}
+
+## Summary
+
+This paper reports 10-year results from the ACTIVE randomised trial, comparing autologous chondrocyte implantation (ACI) with standard surgical treatments for knee cartilage defects. It provides rare long-term randomised evidence that ACI is an effective option, and was selected as the journal's **Editor's Choice (Clinical)** article. A commentary on the paper (DOI: 10.1016/j.joca.2026.07.008) discusses the findings in relation to NICE guidance on ACI.

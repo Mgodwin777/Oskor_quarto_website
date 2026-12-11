@@ -1,0 +1,25 @@
+---
+title: "Bioinformatics Analysis of the Spinal Cord Injured Plasma Proteome: A Focus on the Liver"
+date: '2026-05-08'
+author:
+- Morgan Godwin
+- Sharon J. Brown
+- Gabriel Mateus Bernardo Harrington
+- Srinivasa C. Budithi
+- John S. Riddell
+- Charlotte H. Hulme
+- Karina T. Wright
+categories:
+- Journal article
+title-block-banner: false
+venue: 'Livers'
+description: 'Livers'
+---
+
+*Livers*
+
+[DOI: 10.3390/livers6030038](https://doi.org/10.3390/livers6030038){.btn .btn-outline-primary .btn-sm}
+
+## Summary
+
+This open-access study re-analysed proteomic data from people with spinal cord injury and from experimental models, looking at liver-associated proteins and pathways. It found changes linked to inflammation, metabolism and neurological recovery, and suggests liver-associated proteins could be useful biomarkers for predicting recovery after spinal cord injury. The paper was selected as an **Editor's Choice** article in *Livers*.

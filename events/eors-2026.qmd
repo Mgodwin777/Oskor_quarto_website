@@ -1,0 +1,9 @@
+---
+title: "Yumna Ladha presents at EORS 2026 in Madrid"
+date: '2026-09-25'
+description: "Yumna gave an oral presentation on metabolomic profiling in cartilage repair at the European Orthopaedic Research Society meeting."
+---
+
+PhD student [Yumna Ladha](../people/Yumna_Ladha.qmd) attended the **European Orthopaedic Research Society (EORS) Annual Meeting 2026** in Madrid, where she gave an oral presentation on her PhD research into **metabolomic profiling in cartilage repair**.
+
+The meeting featured sessions on osteoarthritis, cartilage repair, biomaterials and scaffold-based approaches to tissue regeneration.

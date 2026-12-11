@@ -1,0 +1,9 @@
+---
+title: "Ben Woodhouse presents at MERCIA 2026"
+date: '2026-12-02'
+description: "Ben shared an update on his PhD research into cam cartilage for hip cartilage repair."
+---
+
+PhD student [Ben Woodhouse](../people/2024-10-10-ben-woodhouse.qmd) presented at the **MERCIA 2026** meeting, giving an update on his PhD research into whether cartilage from cam deformities, which is normally discarded during hip arthroscopy, could be used to repair damaged hip cartilage.
+
+Ben's research is supported by The Orthopaedic Institute Ltd.

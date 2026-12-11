@@ -1,0 +1,11 @@
+---
+title: "OsKOR research featured in BBC Science Focus"
+date: '2025-11-19'
+description: "Professor Karina Wright discusses ACI and the ASCOT trial in a BBC Science Focus feature on new osteoarthritis treatments."
+---
+
+Our team's work, led by [Professor Karina Wright](../people/karina_wright.qmd), was featured in **BBC Science Focus** in an article on how cell therapies, early diagnosis and targeted treatments could change osteoarthritis care from managing symptoms to modifying the disease.
+
+The article covers the group's long experience with **autologous chondrocyte implantation (ACI)** and our **ASCOT clinical trial**, which compares ACI, mesenchymal stem cell therapy and a combination of the two in early osteoarthritis.
+
+[Read the article on BBC Science Focus](https://www.sciencefocus.com/the-human-body/brink-curing-arthritis-osteoarthritis){.btn .btn-outline-primary .btn-sm}
