@@ -39,6 +39,14 @@
   {
     "listing": "/index.html",
     "items": [
+      "/events/wmori-workshop-2027.html",
+      "/events/mercia-2026.html",
+      "/events/larissa-rix-icrs-fellowship.html",
+      "/events/eors-2026.html",
+      "/events/boa-congress-2026.html",
+      "/events/bors-2026-glasgow.html",
+      "/events/esska-2026-award.html",
+      "/events/bbc-science-focus.html",
       "/events/snowpaedic-challenge-2022.html",
       "/events/rheumato.html",
       "/events/isev.html",
@@ -70,6 +78,10 @@
   {
     "listing": "/publications.html",
     "items": [
+      "/publications/cam-cartilage-as-an-autologous-tissue-source-for-hip-cartilage-repair-a.html",
+      "/publications/ten-year-follow-up-of-a-randomized-trial-of-autologous-chondrocyte-impla.html",
+      "/publications/a-systematic-review-and-meta-analysis-of-regenerative-therapies-for-hip.html",
+      "/publications/bioinformatics-analysis-of-the-spinal-cord-injured-plasma-proteome-a-fo.html",
       "/publications/paris-study-potential-biomarkers-predicting-response-to-tnfi-in-psoria.html",
       "/publications/a-comprehensive-proteomic-and-bioinformatic-analysis-of-human-spinal-c.html",
       "/publications/using-nanopore-sequencing-to-identify-bacterial-infection-in-joint-rep.html",
@@ -205,6 +217,14 @@
   {
     "listing": "/events.html",
     "items": [
+      "/events/wmori-workshop-2027.html",
+      "/events/mercia-2026.html",
+      "/events/larissa-rix-icrs-fellowship.html",
+      "/events/eors-2026.html",
+      "/events/boa-congress-2026.html",
+      "/events/bors-2026-glasgow.html",
+      "/events/esska-2026-award.html",
+      "/events/bbc-science-focus.html",
       "/events/snowpaedic-challenge-2022.html",
       "/events/rheumato.html",
       "/events/isev.html",
