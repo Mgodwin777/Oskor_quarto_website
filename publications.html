@@ -1,0 +1,2523 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Papers, reviews, conference abstracts and book chapters from the group. Search by title, author or journal.">
+
+<title>Publications – OsKOR</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./images/logo.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-9ebc3662ca63b101f03af1a9727bddf5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-listing .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-date','listing-title','listing-venue','listing-author',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-title-sort'] }],
+      page: 25,
+    pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
+      searchColumns: ["listing-date","listing-title","listing-author"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-listing'] = new List('listing-listing', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  </script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./images/logo.png" alt="OsKOR logo" class="navbar-logo light-content">
+    <img src="./images/logo.png" alt="OsKOR logo" class="navbar-logo dark-content">
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./people.html"> 
+<span class="menu-text">Team</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-research" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Research</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-research">    
+        <li>
+    <a class="dropdown-item" href="./projects.html">
+ <span class="dropdown-text">Projects</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./publications.html">
+ <span class="dropdown-text">Publications</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./equipment.html">
+ <span class="dropdown-text">Equipment</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-news" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">News</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-news">    
+        <li>
+    <a class="dropdown-item" href="./events.html">
+ <span class="dropdown-text">Events</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./posts.html">
+ <span class="dropdown-text">Posts</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./vacancies.html"> 
+<span class="menu-text">Vacancies</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">Contact</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://twitter.com/CellTherapyRJAH"> <i class="bi bi-twitter-x" role="img" aria-label="OsKOR on X/Twitter">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Search"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content column-page" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Publications</h1>
+</div>
+
+<div>
+  <div class="description">
+    Papers, reviews, conference abstracts and book chapters from the group. Search by title, author or journal.
+  </div>
+</div>
+
+
+<div class="quarto-title-meta column-page">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+
+
+
+
+<div class="quarto-listing quarto-listing-container-table" id="listing-listing">
+<div class="listing-actions-group">
+   <div class="input-group input-group-sm quarto-listing-sort">
+    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
+    <select id="listing-listing-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-listing'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
+      <option value="" disabled="" selected="" hidden="">Order By</option>
+      <option value="index" data-direction="asc">Default</option>
+      <option value="listing-date-sort" data-direction="asc">
+        Year - Oldest
+      </option>
+      <option value="listing-date-sort" data-direction="desc">
+        Year - Newest
+      </option>
+      <option value="listing-title-sort" data-direction="asc">
+        Title
+      </option>
+      <option value="listing-author" data-direction="asc">
+        Authors
+      </option>
+    </select>
+  </div>
+    <div class="input-group input-group-sm quarto-listing-filter">
+      <span class="input-group-text"><i class="bi bi-search"></i></span>
+      <input type="text" class="search form-control" placeholder="Filter">
+    </div>
+</div>
+<table class="quarto-listing-table table">
+<thead>
+<tr>
+
+<th>
+<a class="sort" data-sort="listing-date-sort" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Year</a>
+</th>
+
+<th>
+<a class="sort" data-sort="listing-title-sort" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Title</a>
+</th>
+
+<th>
+Journal
+</th>
+
+<th>
+<a class="sort" data-sort="listing-author" onclick="if (this.classList.contains('sort-asc')) { this.classList.add('sort-desc'); this.classList.remove('sort-asc') } else { this.classList.add('sort-asc'); this.classList.remove('sort-desc')} return false;">Authors</a>
+</th>
+
+</tr>
+</thead>
+<tbody class="list">
+
+<tr data-index="0" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1718150400000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="572" data-listing-title-sort="PARIS Study: Potential biomarkers predicting response to TNFi in Psoriatic Arthritis" data-listing-filename-sort="paris-study-potential-biomarkers-predicting-response-to-tnfi-in-psoria.qmd">
+<td>
+<span class="listing-date">2024</span>
+</td>
+<td>
+<a href="./publications/paris-study-potential-biomarkers-predicting-response-to-tnfi-in-psoria.html" class="title listing-title">PARIS Study: Potential biomarkers predicting response to TNFi in Psoriatic Arthritis</a>
+</td>
+<td>
+<span class="listing-venue">Annals of the Rheumatic Diseases (EULAR 2024 abstract)</span>
+</td>
+<td>
+<span class="listing-author">Anaïs Makos, Harry Grime, Roshan Amarasena, Jan Herman Kuiper, Oksana Kehoe</span>
+</td>
+
+</tr>
+
+<tr data-index="1" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1717113600000" data-listing-file-modified-sort="1796997362881" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="185" data-listing-title-sort="A comprehensive proteomic and bioinformatic analysis of human spinal cord injury plasma identifies proteins associated with the complement cascade and liver function as potential prognostic indicators of neurological outcome" data-listing-filename-sort="a-comprehensive-proteomic-and-bioinformatic-analysis-of-human-spinal-c.qmd">
+<td>
+<span class="listing-date">2024</span>
+</td>
+<td>
+<a href="./publications/a-comprehensive-proteomic-and-bioinformatic-analysis-of-human-spinal-c.html" class="title listing-title">A comprehensive proteomic and bioinformatic analysis of human spinal cord injury plasma identifies proteins associated with the complement cascade and liver function as potential prognostic indicators of neurological outcome</a>
+</td>
+<td>
+<span class="listing-venue">Journal of Neurotrauma</span>
+</td>
+<td>
+<span class="listing-author">Mateus Harrington, Paul Cool, Charlotte Hulme, Jessica Fisher-Stokes, Mandy Peffers, Wagih El Masri, Aheed Osman, Joy Roy Chowdhury, Naveen Kumar, Srinivasa Budithi, Karina Wright</span>
+</td>
+
+</tr>
+
+<tr data-index="2" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1711756800000" data-listing-file-modified-sort="1796997362892" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="227" data-listing-title-sort="Using Nanopore sequencing to identify bacterial infection in joint replacements, preliminary study." data-listing-filename-sort="using-nanopore-sequencing-to-identify-bacterial-infection-in-joint-rep.qmd">
+<td>
+<span class="listing-date">2024</span>
+</td>
+<td>
+<a href="./publications/using-nanopore-sequencing-to-identify-bacterial-infection-in-joint-rep.html" class="title listing-title">Using Nanopore sequencing to identify bacterial infection in joint replacements, preliminary study.</a>
+</td>
+<td>
+<span class="listing-venue">Briefings in Functional Genomics</span>
+</td>
+<td>
+<span class="listing-author">Hollie Wilkinson, Jamie McDonald, Helen McCarthy, Jade Perry, Karina Wright, Charlotte Hulme, Paul Cool</span>
+</td>
+
+</tr>
+
+<tr data-index="3" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1707436800000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="350" data-listing-title-sort="No Correlation Exists Between Tibial- and Femoral-Based Measurements of Patella Alta in a Population With Chronic Patellofemoral Pain or Instability Undergoing Patella Distalization" data-listing-filename-sort="no-correlation-exists-between-tibial-and-femoral-based-measurements-of.qmd">
+<td>
+<span class="listing-date">2024</span>
+</td>
+<td>
+<a href="./publications/no-correlation-exists-between-tibial-and-femoral-based-measurements-of.html" class="title listing-title">No Correlation Exists Between Tibial- and Femoral-Based Measurements of Patella Alta in a Population With Chronic Patellofemoral Pain or Instability Undergoing Patella Distalization</a>
+</td>
+<td>
+<span class="listing-venue">Arthroscopy: The Journal of Arthroscopic &amp; Related Surgery</span>
+</td>
+<td>
+<span class="listing-author">Martyn Snow, Nishant Singh, Larissa Rix, Mohammad Haikal</span>
+</td>
+
+</tr>
+
+<tr data-index="4" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1644537600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="243" data-listing-title-sort="Osteochondral Lesions of the Ankle Treated with Bone Marrow Concentrate with Hyaluronan and Fibrin: A Single-Centre Study" data-listing-filename-sort="osteochondral-lesions-of-the-ankle-treated-with-bone-marrow-concentrat.qmd">
+<td>
+<span class="listing-date">2022</span>
+</td>
+<td>
+<a href="./publications/osteochondral-lesions-of-the-ankle-treated-with-bone-marrow-concentrat.html" class="title listing-title">Osteochondral Lesions of the Ankle Treated with Bone Marrow Concentrate with Hyaluronan and Fibrin: A Single-Centre Study</a>
+</td>
+<td>
+<span class="listing-venue">Cells</span>
+</td>
+<td>
+<span class="listing-author">Sameera Abas, Jan Herman Kuiper, Sally Roberts, Helen McCarthy, Mike Williams, Andrew Bing, Bernhard Tins , Nilesh Makwana</span>
+</td>
+
+</tr>
+
+<tr data-index="5" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1619136000000" data-listing-file-modified-sort="1796997362889" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="199" data-listing-title-sort="The management of talar osteochondral lesions - Current concepts" data-listing-filename-sort="the-management-of-talar-osteochondral-lesions-current-concepts.qmd">
+<td>
+<span class="listing-date">2021</span>
+</td>
+<td>
+<a href="./publications/the-management-of-talar-osteochondral-lesions-current-concepts.html" class="title listing-title">The management of talar osteochondral lesions - Current concepts</a>
+</td>
+<td>
+<span class="listing-venue">Journal of Arthroscopy and Joint Surgery</span>
+</td>
+<td>
+<span class="listing-author">Tian Lan, Helen McCarthy, Charlotte Hulme, Karina Wright, Nilesh Makwana</span>
+</td>
+
+</tr>
+
+<tr data-index="6" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1619136000000" data-listing-file-modified-sort="1796997362891" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="371" data-listing-title-sort="Two independent proteomic approaches provide a comprehensive analysis of the synovial fluid proteome response to Autologous Chondrocyte Implantation" data-listing-filename-sort="two-independent-proteomic-approaches-provide-a-comprehensive-analysis.qmd">
+<td>
+<span class="listing-date">2021</span>
+</td>
+<td>
+<a href="./publications/two-independent-proteomic-approaches-provide-a-comprehensive-analysis.html" class="title listing-title">Two independent proteomic approaches provide a comprehensive analysis of the synovial fluid proteome response to Autologous Chondrocyte Implantation</a>
+</td>
+<td>
+<span class="listing-venue">Arthritis Research &amp; Therapy</span>
+</td>
+<td>
+<span class="listing-author">Charlotte Hulme, Emma L. Wilson, Heidi R. Fuller, Sally Roberts, James B. Richardson, Pete Gallacher, Mandy J. Peffers, Sally L. Shirran, Catherine H. Botting, Karina Wright</span>
+</td>
+
+</tr>
+
+<tr data-index="7" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1617148800000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="387" data-listing-title-sort="Identification of Candidate Synovial Fluid Biomarkers for the Prediction of Patient Outcome After Microfracture or Osteotomy" data-listing-filename-sort="identification-of-candidate-synovial-fluid-biomarkers-for-the-predicti.qmd">
+<td>
+<span class="listing-date">2021</span>
+</td>
+<td>
+<a href="./publications/identification-of-candidate-synovial-fluid-biomarkers-for-the-predicti.html" class="title listing-title">Identification of Candidate Synovial Fluid Biomarkers for the Prediction of Patient Outcome After Microfracture or Osteotomy</a>
+</td>
+<td>
+<span class="listing-venue">The American Journal of Sports Medicine</span>
+</td>
+<td>
+<span class="listing-author">Charlotte Hulme, Mandy J. Peffers, Gabriel Mateus Bernardo Harrington, Emma Wilson, Jade Perry, Sally Roberts, Pete Gallacher, Paul Jermin, Karina Wright</span>
+</td>
+
+</tr>
+
+<tr data-index="8" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1614038400000" data-listing-file-modified-sort="1796997362885" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="204" data-listing-title-sort="Evaluating patient perspectives on participating in scientific research and clinical trials for the treatment of spinal cord injury" data-listing-filename-sort="evaluating-patient-perspectives-on-participating-in-scientific-researc.qmd">
+<td>
+<span class="listing-date">2021</span>
+</td>
+<td>
+<a href="./publications/evaluating-patient-perspectives-on-participating-in-scientific-researc.html" class="title listing-title">Evaluating patient perspectives on participating in scientific research and clinical trials for the treatment of spinal cord injury</a>
+</td>
+<td>
+<span class="listing-venue">Scientific Reports</span>
+</td>
+<td>
+<span class="listing-author">Soukaina Bahsoun, Jan-Herman Kuiper, Charlotte Hulme, Angus J. Armstrong Twigg, Wagih El Masri, Clive Glass, Bakul Soni, Naveen Kumar, Joy Roy Chowdhury, Aheed Osman, Karina Wright</span>
+</td>
+
+</tr>
+
+<tr data-index="9" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1602460800000" data-listing-file-modified-sort="1796997362883" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="208" data-listing-title-sort="Characterization of regional meniscal cell and chondrocyte phenotypes and chondrogenic differentiation with histological analysis in osteoarthritic donor-matched tissues" data-listing-filename-sort="characterisation-meniscal-cell-region-2021-02-01.qmd">
+<td>
+<span class="listing-date">2020</span>
+</td>
+<td>
+<a href="./publications/characterisation-meniscal-cell-region-2021-02-01.html" class="title listing-title">Characterization of regional meniscal cell and chondrocyte phenotypes and chondrogenic differentiation with histological analysis in osteoarthritic donor-matched tissues</a>
+</td>
+<td>
+<span class="listing-venue">Scientific Reports</span>
+</td>
+<td>
+<span class="listing-author">Jingsong Wang, Sally Roberts, Jan Herman Kuiper, Weiguo Zhang, John Garcia, Zhanfeng Cui, Karina Wright</span>
+</td>
+
+</tr>
+
+<tr data-index="10" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1595808000000" data-listing-file-modified-sort="1796997362888" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="236" data-listing-title-sort="Routinely measured haematological markers can help to predict AIS scores following spinal cord injury" data-listing-filename-sort="sci-routine-modelling-2020-12-02.qmd">
+<td>
+<span class="listing-date">2020</span>
+</td>
+<td>
+<a href="./publications/sci-routine-modelling-2020-12-02.html" class="title listing-title">Routinely measured haematological markers can help to predict AIS scores following spinal cord injury</a>
+</td>
+<td>
+<span class="listing-venue">Journal of Neurotrauma</span>
+</td>
+<td>
+<span class="listing-author">Gabriel Mateus Bernardo Harrington, Paul Cool, Charlotte Hulme, Aheed Osman, Joy Chowdhury, Naveen Kumar, Srinivasa Budithi, Karina Wright</span>
+</td>
+
+</tr>
+
+<tr data-index="11" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1584489600000" data-listing-file-modified-sort="1796997362890" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="287" data-listing-title-sort="The synovial fluid from patients with focal cartilage defects contains mesenchymal stem/stromal cells and macrophages with pro- and anti-inflammatory phenotypes" data-listing-filename-sort="the-synovial-fluid-from-patients-with-focal-cartilage-defects-contains.qmd">
+<td>
+<span class="listing-date">2020</span>
+</td>
+<td>
+<a href="./publications/the-synovial-fluid-from-patients-with-focal-cartilage-defects-contains.html" class="title listing-title">The synovial fluid from patients with focal cartilage defects contains mesenchymal stem/stromal cells and macrophages with pro- and anti-inflammatory phenotypes</a>
+</td>
+<td>
+<span class="listing-venue">Osteoarthritis and Cartilage Open</span>
+</td>
+<td>
+<span class="listing-author">John Garcia, Charlotte Hulme, Claire Mennan, Sally Roberts, Yvonne M. Bastiaansen-Jenniskens, Gerjo J.V.M.van Oschc, Bernhard Tins, Peter Gallacher, Karina Wright</span>
+</td>
+
+</tr>
+
+<tr data-index="12" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1578528000000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="246" data-listing-title-sort="A Preliminary Cohort Study Assessing Routine Blood Analyte Levels and Neurological Outcome Following Spinal Cord Injury" data-listing-filename-sort="perlim-sci-routine-modelling-2020-12-02.qmd">
+<td>
+<span class="listing-date">2020</span>
+</td>
+<td>
+<a href="./publications/perlim-sci-routine-modelling-2020-12-02.html" class="title listing-title">A Preliminary Cohort Study Assessing Routine Blood Analyte Levels and Neurological Outcome Following Spinal Cord Injury</a>
+</td>
+<td>
+<span class="listing-venue">Journal of Neurotrauma</span>
+</td>
+<td>
+<span class="listing-author">Gabriel Mateus Bernardo Harrington, Sharon Brown, Charlotte Hulme, Rachel Morris, Anna Stanley, Wai-Hung Tsang, Aheed Osman, Joy Chowdhury, Naveen Kumar, Karina Wright</span>
+</td>
+
+</tr>
+
+<tr data-index="13" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1557273600000" data-listing-file-modified-sort="1796997362881" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="305" data-listing-title-sort="Combined Autologous Chondrocyte and Bone Marrow Mesenchymal Stromal Cell Implantation in the Knee: An 8-year Follow Up of Two First-In-Man Cases" data-listing-filename-sort="aci-case-study-2021-02-01.qmd">
+<td>
+<span class="listing-date">2019</span>
+</td>
+<td>
+<a href="./publications/aci-case-study-2021-02-01.html" class="title listing-title">Combined Autologous Chondrocyte and Bone Marrow Mesenchymal Stromal Cell Implantation in the Knee: An 8-year Follow Up of Two First-In-Man Cases</a>
+</td>
+<td>
+<span class="listing-venue">Cell Transplantation</span>
+</td>
+<td>
+<span class="listing-author">Jingsong Wang, Karina T Wright, Jade Perry, Bernhard Tins, Timothy Hopkins, Charlotte Hulme, Helen S McCarthy, Ashley Brown, James B Richardson</span>
+</td>
+
+</tr>
+
+<tr data-index="14" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1552867200000" data-listing-file-modified-sort="1796997362881" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="355" data-listing-title-sort="A comprehensive characterisation of large-scale expanded human bone marrow and umbilical cord mesenchymal stem cells" data-listing-filename-sort="a-comprehensive-characterisation-of-large-scale-expanded-human-bone-ma.qmd">
+<td>
+<span class="listing-date">2019</span>
+</td>
+<td>
+<a href="./publications/a-comprehensive-characterisation-of-large-scale-expanded-human-bone-ma.html" class="title listing-title">A comprehensive characterisation of large-scale expanded human bone marrow and umbilical cord mesenchymal stem cells</a>
+</td>
+<td>
+<span class="listing-venue">Stem Cell Research &amp; Therapy</span>
+</td>
+<td>
+<span class="listing-author">Claire Mennan, John Garcia, Sally Roberts, Charlotte Hulme, Karina Wright</span>
+</td>
+
+</tr>
+
+<tr data-index="15" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1552089600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="180" data-listing-title-sort="Regenerative Medicine: A Review of the Evolution of Autologous Chondrocyte Implantation (ACI) Therapy" data-listing-filename-sort="review-evolution-aci-2021-01-27.qmd">
+<td>
+<span class="listing-date">2019</span>
+</td>
+<td>
+<a href="./publications/review-evolution-aci-2021-01-27.html" class="title listing-title">Regenerative Medicine: A Review of the Evolution of Autologous Chondrocyte Implantation (ACI) Therapy</a>
+</td>
+<td>
+<span class="listing-venue">Bioengineering</span>
+</td>
+<td>
+<span class="listing-author">Rebecca Davies, Nicola Kuiper</span>
+</td>
+
+</tr>
+
+<tr data-index="16" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1498780800000" data-listing-file-modified-sort="1796997362882" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="334" data-listing-title-sort="Autologous chondrocyte implantation-derived synovial fluids display distinct responder and non-responder proteomic profiles" data-listing-filename-sort="autologous-chondrocyte-implantation-derived-synovial-fluids-display-di.qmd">
+<td>
+<span class="listing-date">2017</span>
+</td>
+<td>
+<a href="./publications/autologous-chondrocyte-implantation-derived-synovial-fluids-display-di.html" class="title listing-title">Autologous chondrocyte implantation-derived synovial fluids display distinct responder and non-responder proteomic profiles</a>
+</td>
+<td>
+<span class="listing-venue">Arthritis Research &amp; Therapy</span>
+</td>
+<td>
+<span class="listing-author">Charlotte Hulme, Emma L. Wilson, Mandy J. Peffers, Sally Roberts, Deborah M. Simpson, James B. Richardson, Pete Gallacher, Karina Wright</span>
+</td>
+
+</tr>
+
+<tr data-index="17" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1362700800000" data-listing-file-modified-sort="1796997362883" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="104" data-listing-title-sort="Cell cultured chondrocyte implantation and scaffold techniques for osteochondral talar lesions" data-listing-filename-sort="cell-cultured-chondrocyte-implantation-and-scaffold-techniques-for-ost.qmd">
+<td>
+<span class="listing-date">2013</span>
+</td>
+<td>
+<a href="./publications/cell-cultured-chondrocyte-implantation-and-scaffold-techniques-for-ost.html" class="title listing-title">Cell cultured chondrocyte implantation and scaffold techniques for osteochondral talar lesions</a>
+</td>
+<td>
+<span class="listing-venue">Foot and Ankle Clinics</span>
+</td>
+<td>
+<span class="listing-author">Ben Johnson, Caroline Lever, Sally Roberts, James Richardson, Helen McCarthy, Paul Harrison, Patrick Laing, Nilesh Makwana</span>
+</td>
+
+</tr>
+
+<tr data-index="18" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1362700800000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="216" data-listing-title-sort="Extracellular vesicles derived from umbilical cord mesenchymal stromal cells show enhanced anti-inflammatory properties via upregulation of miRNAs after pro-inflammatory priming" data-listing-filename-sort="extracellular-vesicles-derived-from-umbilical-cord-mesenchymal-stromal.qmd">
+<td>
+<span class="listing-date">2013</span>
+</td>
+<td>
+<a href="./publications/extracellular-vesicles-derived-from-umbilical-cord-mesenchymal-stromal.html" class="title listing-title">Extracellular vesicles derived from umbilical cord mesenchymal stromal cells show enhanced anti-inflammatory properties via upregulation of miRNAs after pro-inflammatory priming</a>
+</td>
+<td>
+<span class="listing-venue">Stem cell</span>
+</td>
+<td>
+<span class="listing-author">Mairead Hyland, Claire Mennan, Rebecca Davies, Emma Wilson, Daniel P Tonge, Aled Clayton, Oksana Kehoe</span>
+</td>
+
+</tr>
+
+<tr data-index="19" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1362700800000" data-listing-file-modified-sort="1796997362882" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="470" data-listing-title-sort="Autologous Bone Plug Supplemented With Autologous Chondrocyte Implantation in Osteochondral Defects of the Knee" data-listing-filename-sort="autologous-bone-plug-supplemented-with-autologous-chondrocyte-implanta.qmd">
+<td>
+<span class="listing-date">2013</span>
+</td>
+<td>
+<a href="./publications/autologous-bone-plug-supplemented-with-autologous-chondrocyte-implanta.html" class="title listing-title">Autologous Bone Plug Supplemented With Autologous Chondrocyte Implantation in Osteochondral Defects of the Knee</a>
+</td>
+<td>
+<span class="listing-venue">The American Journal of Sports Medicine</span>
+</td>
+<td>
+<span class="listing-author">Atanu Bhattacharjee, Helen McCarthy, Bernhard Tins, Sally Roberts, Jan Herman Kuiper, Paul Harrison, James Richardson</span>
+</td>
+
+</tr>
+
+<tr data-index="20" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1362700800000" data-listing-file-modified-sort="1796997362881" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="257" data-listing-title-sort="A histological comparison of the repair tissue formed when using either Chondrogide(®) or periosteum during autologous chondrocyte implantation" data-listing-filename-sort="a-histological-comparison-of-the-repair-tissue-formed-when-using-eithe.qmd">
+<td>
+<span class="listing-date">2013</span>
+</td>
+<td>
+<a href="./publications/a-histological-comparison-of-the-repair-tissue-formed-when-using-eithe.html" class="title listing-title">A histological comparison of the repair tissue formed when using either Chondrogide(®) or periosteum during autologous chondrocyte implantation</a>
+</td>
+<td>
+<span class="listing-venue">Osteoarthritis and Cartilage</span>
+</td>
+<td>
+<span class="listing-author">Helen McCarthy, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="21" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1362700800000" data-listing-file-modified-sort="1796997362885" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="266" data-listing-title-sort="Evaluating Joint Morbidity after Chondral Harvest for Autologous Chondrocyte Implantation (ACI): A Study of ACI-Treated Ankles and Hips with a Knee Chondral Harvest" data-listing-filename-sort="evaluating-joint-morbidity-after-chondral-harvest-for-autologous-chond.qmd">
+<td>
+<span class="listing-date">2013</span>
+</td>
+<td>
+<a href="./publications/evaluating-joint-morbidity-after-chondral-harvest-for-autologous-chond.html" class="title listing-title">Evaluating Joint Morbidity after Chondral Harvest for Autologous Chondrocyte Implantation (ACI): A Study of ACI-Treated Ankles and Hips with a Knee Chondral Harvest</a>
+</td>
+<td>
+<span class="listing-venue">Cartilage</span>
+</td>
+<td>
+<span class="listing-author">Helen McCarthy, James Richardson, Jane Parker, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="22" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1362700800000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="308" data-listing-title-sort="Fourier transform infrared imaging and infrared fiber optic probe spectroscopy identify collagen type in connective tissues" data-listing-filename-sort="fourier-transform-infrared-imaging-and-infrared-fiber-optic-probe-spec.qmd">
+<td>
+<span class="listing-date">2013</span>
+</td>
+<td>
+<a href="./publications/fourier-transform-infrared-imaging-and-infrared-fiber-optic-probe-spec.html" class="title listing-title">Fourier transform infrared imaging and infrared fiber optic probe spectroscopy identify collagen type in connective tissues</a>
+</td>
+<td>
+<span class="listing-venue">PLoS One</span>
+</td>
+<td>
+<span class="listing-author">Arash Hanifi, Helen McCarthy, Sally Roberts, Nancy Pleshko</span>
+</td>
+
+</tr>
+
+<tr data-index="23" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362883" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="5" data-listing-title-sort="Autophosphorylation of cGMP-dependent protein kinases in rat spleen lymphocytes" data-listing-filename-sort="autophosphorylation-of-cgmp-dependent-protein-kinases-in-rat-spleen-ly.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/autophosphorylation-of-cgmp-dependent-protein-kinases-in-rat-spleen-ly.html" class="title listing-title">Autophosphorylation of cGMP-dependent protein kinases in rat spleen lymphocytes</a>
+</td>
+<td>
+<span class="listing-venue">The Bulletin of Kiev University</span>
+</td>
+<td>
+<span class="listing-author">Ostapchenko L.I, Oksana Kehoe, Kirpenko T</span>
+</td>
+
+</tr>
+
+<tr data-index="24" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362883" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="180" data-listing-title-sort="Bone marrow stromal cells stimulate neurite outgrowth over neural proteoglycans (CSPG), myelin associated glycoprotein and Nogo-A" data-listing-filename-sort="bone-marrow-stromal-cells-stimulate-neurite-outgrowth-over-neural-prot.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/bone-marrow-stromal-cells-stimulate-neurite-outgrowth-over-neural-prot.html" class="title listing-title">Bone marrow stromal cells stimulate neurite outgrowth over neural proteoglycans (CSPG), myelin associated glycoprotein and Nogo-A</a>
+</td>
+<td>
+<span class="listing-venue">Biochemical and Biophysical Researh Communications</span>
+</td>
+<td>
+<span class="listing-author">Karina Wright, Wagih El Masri, Aheed Osman, Sally Roberts, Giselle Chamberlain, Brian A.Ashton, William E.B.Johnson</span>
+</td>
+
+</tr>
+
+<tr data-index="25" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="230" data-listing-title-sort="Mesenchymal stromal cells derived from whole human umbilical cord exhibit similar properties to those derived from Wharton's jelly and bone marrow" data-listing-filename-sort="mesenchymal-stromal-cells-derived-from-whole-human-umbilical-cord-exhi.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/mesenchymal-stromal-cells-derived-from-whole-human-umbilical-cord-exhi.html" class="title listing-title">Mesenchymal stromal cells derived from whole human umbilical cord exhibit similar properties to those derived from Wharton’s jelly and bone marrow</a>
+</td>
+<td>
+<span class="listing-venue">FEBS Open Bio</span>
+</td>
+<td>
+<span class="listing-author">Claire Mennan, Sharon Brown, Helen McCarthy, Eleni Mavrogonatou, Dimitris Kletsas, John Garcia, Birender Balain, James Richardson, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="26" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="274" data-listing-title-sort="Injected human umbilical cord-derived mesenchymal stromal cells do not appear to elicit an inflammatory response in a murine model of osteoarthritis" data-listing-filename-sort="injected-human-umbilical-cord-derived-mesenchymal-stromal-cells-do-not.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/injected-human-umbilical-cord-derived-mesenchymal-stromal-cells-do-not.html" class="title listing-title">Injected human umbilical cord-derived mesenchymal stromal cells do not appear to elicit an inflammatory response in a murine model of osteoarthritis</a>
+</td>
+<td>
+<span class="listing-venue">Osteoarthritis and Cartilage Open</span>
+</td>
+<td>
+<span class="listing-author">Jade Perry, Helen McCarthy, George Bou-Gharios, Robert van ’t Hof, Paul Milner, Claire Mennan, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="27" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="329" data-listing-title-sort="Intra-articular injection of mesenchymal stem cells leads to reduced inflammation and cartilage damage in murine antigen-induced arthritis" data-listing-filename-sort="intra-articular-injection-of-mesenchymal-stem-cells-leads-to-reduced-i.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/intra-articular-injection-of-mesenchymal-stem-cells-leads-to-reduced-i.html" class="title listing-title">Intra-articular injection of mesenchymal stem cells leads to reduced inflammation and cartilage damage in murine antigen-induced arthritis</a>
+</td>
+<td>
+<span class="listing-venue">Journal of Translational Medicine</span>
+</td>
+<td>
+<span class="listing-author">Oksana Kehoe, Alison Cartwright, Ayman Askari, Alicia J El Haj, Jim Middleton</span>
+</td>
+
+</tr>
+
+<tr data-index="28" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362889" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="269" data-listing-title-sort="Soluble syndecan-3 binds chemokines, reduces leukocyte migration in vitro and ameliorates disease severity in models of rheumatoid arthritis" data-listing-filename-sort="soluble-syndecan-3-binds-chemokines-reduces-leukocyte-migration-in-vit.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/soluble-syndecan-3-binds-chemokines-reduces-leukocyte-migration-in-vit.html" class="title listing-title">Soluble syndecan-3 binds chemokines, reduces leukocyte migration in vitro and ameliorates disease severity in models of rheumatoid arthritis</a>
+</td>
+<td>
+<span class="listing-venue">Arthritis Research &amp; Therapy</span>
+</td>
+<td>
+<span class="listing-author">Andrew D. Eustace, Emily F. McNaughton, Sophie King, Oksana Kehoe, Andreas Kungl, Derek Mattey, Angela H. Nobbs, Neil Williams, Jim Middleton</span>
+</td>
+
+</tr>
+
+<tr data-index="29" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362891" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="239" data-listing-title-sort="Transplantation of Mesenchymal Stem Cells Promotes an Alternative Pathway of Macrophage Activation and Functional Recovery after Spinal Cord Injury" data-listing-filename-sort="transplantation-of-mesenchymal-stem-cells-promotes-an-alternative-path.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/transplantation-of-mesenchymal-stem-cells-promotes-an-alternative-path.html" class="title listing-title">Transplantation of Mesenchymal Stem Cells Promotes an Alternative Pathway of Macrophage Activation and Functional Recovery after Spinal Cord Injury</a>
+</td>
+<td>
+<span class="listing-venue">Journal of Neurotrauma</span>
+</td>
+<td>
+<span class="listing-author">Hideaki Nakajima, Kenzo Uchida, Alexander Rodriguez Guerrero, Shuji Watanabe, Daisuke Sugita, Naoto Takeura, Ai Yoshida, Guang Long, Karina Wright, William E.B. Johnson, Hisatoshi Baba</span>
+</td>
+
+</tr>
+
+<tr data-index="30" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="33" data-listing-title-sort="Homing of Mesenchymal Stem Cells" data-listing-filename-sort="homing-of-mesenchymal-stem-cells.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/homing-of-mesenchymal-stem-cells.html" class="title listing-title">Homing of Mesenchymal Stem Cells</a>
+</td>
+<td>
+<span class="listing-venue">Stem Cells</span>
+</td>
+<td>
+<span class="listing-author">Oksana Kehoe, James Martin Fox, Jim Middleton</span>
+</td>
+
+</tr>
+
+<tr data-index="31" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362883" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="296" data-listing-title-sort="Autologous Chondrocyte Implantation in Osteochondral Defects of the Talus: Two to Fourteen Year Follow-up Study" data-listing-filename-sort="autologous-chondrocyte-implantation-in-osteochondral-defects-of-the-ta.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/autologous-chondrocyte-implantation-in-osteochondral-defects-of-the-ta.html" class="title listing-title">Autologous Chondrocyte Implantation in Osteochondral Defects of the Talus: Two to Fourteen Year Follow-up Study</a>
+</td>
+<td>
+<span class="listing-venue">&nbsp;</span>
+</td>
+<td>
+<span class="listing-author">Jan Herman Kuiper, Adam Devany, Nilesh Makwana, Anup Pradhan, Caroline Lever, Patrick Laing, Sally Roberts, James Richardson</span>
+</td>
+
+</tr>
+
+<tr data-index="32" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362891" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="311" data-listing-title-sort="The therapeutic effect of umbilical cord mesenchymal stromal cell extracellular vesicles in inflammatory arthritis" data-listing-filename-sort="the-therapeutic-effect-of-umbilical-cord-mesenchymal-stromal-cell-extr.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/the-therapeutic-effect-of-umbilical-cord-mesenchymal-stromal-cell-extr.html" class="title listing-title">The therapeutic effect of umbilical cord mesenchymal stromal cell extracellular vesicles in inflammatory arthritis</a>
+</td>
+<td>
+<span class="listing-venue">Journal of Extracellular Vesicles (ISEV2022 Abstract Book)</span>
+</td>
+<td>
+<span class="listing-author">Rebecca Davies, Mairead Hyland, Claire Mennan, Karina Wright, Mark Platt, Oksana Kehoe</span>
+</td>
+
+</tr>
+
+<tr data-index="33" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="123" data-listing-title-sort="Orthobiologics: Scientific background" data-listing-filename-sort="orthobiologics-scientific-background.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/orthobiologics-scientific-background.html" class="title listing-title">Orthobiologics: Scientific background</a>
+</td>
+<td>
+<span class="listing-venue">Journal of Trauma &amp; Orthopaedics</span>
+</td>
+<td>
+<span class="listing-author">Iain R Murray, Martyn Snow, Cosimo De Bari, Andrew W McCaskie</span>
+</td>
+
+</tr>
+
+<tr data-index="34" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="310" data-listing-title-sort="Mesenchymal Stem Cell Therapy in Rheumatoid Arthritis" data-listing-filename-sort="mesenchymal-stem-cell-therapy-in-rheumatoid-arthritis.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/mesenchymal-stem-cell-therapy-in-rheumatoid-arthritis.html" class="title listing-title">Mesenchymal Stem Cell Therapy in Rheumatoid Arthritis</a>
+</td>
+<td>
+<span class="listing-venue">Bone and Cartilage Regeneration</span>
+</td>
+<td>
+<span class="listing-author">Alasdair G. Kay, Jim Middleton, Oksana Kehoe</span>
+</td>
+
+</tr>
+
+<tr data-index="35" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="271" data-listing-title-sort="Is Chemokine Receptor CCR9 Required for Synovitis in Rheumatoid Arthritis? Deficiency of CCR9 in a Murine Model of Antigen-Induced Arthritis" data-listing-filename-sort="is-chemokine-receptor-ccr9-required-for-synovitis-in-rheumatoid-arthri.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/is-chemokine-receptor-ccr9-required-for-synovitis-in-rheumatoid-arthri.html" class="title listing-title">Is Chemokine Receptor CCR9 Required for Synovitis in Rheumatoid Arthritis? Deficiency of CCR9 in a Murine Model of Antigen-Induced Arthritis</a>
+</td>
+<td>
+<span class="listing-venue">Open Journal of Rheumatology and Autoimmune Diseases,</span>
+</td>
+<td>
+<span class="listing-author">Alison Cartwright, Sophie King, Jim Middleton, Oksana Kehoe</span>
+</td>
+
+</tr>
+
+<tr data-index="36" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362885" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="82" data-listing-title-sort="Dickkopf-1 as a potential therapeutic target in Paget's disease of bone" data-listing-filename-sort="dickkopf-1-as-a-potential-therapeutic-target-in-paget-s-disease-of-bon.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/dickkopf-1-as-a-potential-therapeutic-target-in-paget-s-disease-of-bon.html" class="title listing-title">Dickkopf-1 as a potential therapeutic target in Paget’s disease of bone</a>
+</td>
+<td>
+<span class="listing-venue">Expert Opinion on Therapeutic Targets</span>
+</td>
+<td>
+<span class="listing-author">Helen McCarthy, Michael Marshall</span>
+</td>
+
+</tr>
+
+<tr data-index="37" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362889" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="344" data-listing-title-sort="The Absence of Detectable ADAMTS-4 (Aggrecanase-1) Activity in Synovial Fluid Is a Predictive Indicator of Autologous Chondrocyte Implantation Success" data-listing-filename-sort="the-absence-of-detectable-adamts-4-aggrecanase-1-activity-in-synovial.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/the-absence-of-detectable-adamts-4-aggrecanase-1-activity-in-synovial.html" class="title listing-title">The Absence of Detectable ADAMTS-4 (Aggrecanase-1) Activity in Synovial Fluid Is a Predictive Indicator of Autologous Chondrocyte Implantation Success</a>
+</td>
+<td>
+<span class="listing-venue">The American Journal of Sports Medicine</span>
+</td>
+<td>
+<span class="listing-author">Karina Wright, Jan Herman Kuiper, James Bruce Richardson, Pete Gallacher, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="38" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362891" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="257" data-listing-title-sort="Transparency of the bovine corneal stroma at physiological hydration and its dependence on concentration of the ambient anion" data-listing-filename-sort="transparency-of-the-bovine-corneal-stroma-at-physiological-hydration-a.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/transparency-of-the-bovine-corneal-stroma-at-physiological-hydration-a.html" class="title listing-title">Transparency of the bovine corneal stroma at physiological hydration and its dependence on concentration of the ambient anion</a>
+</td>
+<td>
+<span class="listing-venue">Journal of Physiology</span>
+</td>
+<td>
+<span class="listing-author">Oksana Kostyuk, Oksana Kehoe, Turki M Mubard, Justyn W Regini, Keith M Meek, Andrew J Quantock, Gerald F Elliott, Stuart A Hodson</span>
+</td>
+
+</tr>
+
+<tr data-index="39" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362882" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="254" data-listing-title-sort="An In Vitro Comparison of the Incorporation, Growth, and Chondrogenic Potential of Human Bone Marrow versus Adipose Tissue Mesenchymal Stem Cells in Clinically Relevant Cell Scaffolds Used for Cartilage Repair" data-listing-filename-sort="an-in-vitro-comparison-of-the-incorporation-growth-and-chondrogenic-po.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/an-in-vitro-comparison-of-the-incorporation-growth-and-chondrogenic-po.html" class="title listing-title">An In Vitro Comparison of the Incorporation, Growth, and Chondrogenic Potential of Human Bone Marrow versus Adipose Tissue Mesenchymal Stem Cells in Clinically Relevant Cell Scaffolds Used for Cartilage Repair</a>
+</td>
+<td>
+<span class="listing-venue">Cartilage</span>
+</td>
+<td>
+<span class="listing-author">Nupur Kohli, Karina Wright, Rachel L. Sammons, Lee Jeys, Martyn Snow, William E. B. Johnson</span>
+</td>
+
+</tr>
+
+<tr data-index="40" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362889" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="145" data-listing-title-sort="Syndecan-3: A Signaling Conductor in the Musculoskeletal System" data-listing-filename-sort="syndecan-3-a-signaling-conductor-in-the-musculoskeletal-system.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/syndecan-3-a-signaling-conductor-in-the-musculoskeletal-system.html" class="title listing-title">Syndecan-3: A Signaling Conductor in the Musculoskeletal System</a>
+</td>
+<td>
+<span class="listing-venue">Proteoglycans in Stem Cells</span>
+</td>
+<td>
+<span class="listing-author">Jones FK, Oksana Kehoe, Daroszewska A, van ’t Hof R J, Pisconti A</span>
+</td>
+
+</tr>
+
+<tr data-index="41" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362885" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="310" data-listing-title-sort="Decreased osteogenesis, increased cell senescence and elevated Dickkopf-1 secretion in human fracture non union stromal cells" data-listing-filename-sort="decreased-osteogenesis-increased-cell-senescence-and-elevated-dickkopf.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/decreased-osteogenesis-increased-cell-senescence-and-elevated-dickkopf.html" class="title listing-title">Decreased osteogenesis, increased cell senescence and elevated Dickkopf-1 secretion in human fracture non union stromal cells</a>
+</td>
+<td>
+<span class="listing-venue">Bone</span>
+</td>
+<td>
+<span class="listing-author">StefanBajada , Michael J.Marshall, Karina Wright, James B.Richardson, William E.B.Johnson</span>
+</td>
+
+</tr>
+
+<tr data-index="42" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362884" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="217" data-listing-title-sort="Characterization of the cells in repair tissue following autologous chondrocyte implantation in mankind: a novel report of two cases" data-listing-filename-sort="characterization-of-the-cells-in-repair-tissue-following-autologous-ch.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/characterization-of-the-cells-in-repair-tissue-following-autologous-ch.html" class="title listing-title">Characterization of the cells in repair tissue following autologous chondrocyte implantation in mankind: a novel report of two cases</a>
+</td>
+<td>
+<span class="listing-venue">Regenerative medicine</span>
+</td>
+<td>
+<span class="listing-author">Karina Wright, Claire Mennan, Hannah Fox, James B Richardson, Robin Banerjee, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="43" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="83" data-listing-title-sort="Post-radiation disturbances in the cyclic nucleotide system in rat spleen and thymus lymphocytes" data-listing-filename-sort="post-radiation-disturbances-in-the-cyclic-nucleotide-system-in-rat-spl.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/post-radiation-disturbances-in-the-cyclic-nucleotide-system-in-rat-spl.html" class="title listing-title">Post-radiation disturbances in the cyclic nucleotide system in rat spleen and thymus lymphocytes</a>
+</td>
+<td>
+<span class="listing-venue">Ukrainskii Biokhimicheskii Zhurnal</span>
+</td>
+<td>
+<span class="listing-author">L I Ostapchenko, T I Parkhomets, Oksana Kehoe, N E Kucherenko</span>
+</td>
+
+</tr>
+
+<tr data-index="44" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="128" data-listing-title-sort="Novel Identification of LYVE-1 Positive Macrophages in Rheumatoid Synovial Tissue" data-listing-filename-sort="novel-identification-of-lyve-1-positive-macrophages-in-rheumatoid-syno.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/novel-identification-of-lyve-1-positive-macrophages-in-rheumatoid-syno.html" class="title listing-title">Novel Identification of LYVE-1 Positive Macrophages in Rheumatoid Synovial Tissue</a>
+</td>
+<td>
+<span class="listing-venue">Open Journal of Rheumatology and Autoimmune Diseases</span>
+</td>
+<td>
+<span class="listing-author">Lisa J. M. Rump, Derek L. Mattey, Oksana Kehoe, Jim Middleton</span>
+</td>
+
+</tr>
+
+<tr data-index="45" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="161" data-listing-title-sort="Human adipose tissue-derived mesenchymal stem/stromal cells adhere to and inhibit the growth of Staphylococcus aureus and Pseudomonas aeruginosa" data-listing-filename-sort="human-adipose-tissue-derived-mesenchymal-stem-stromal-cells-adhere-to.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/human-adipose-tissue-derived-mesenchymal-stem-stromal-cells-adhere-to.html" class="title listing-title">Human adipose tissue-derived mesenchymal stem/stromal cells adhere to and inhibit the growth of Staphylococcus aureus and Pseudomonas aeruginosa</a>
+</td>
+<td>
+<span class="listing-venue">Journal of Medical Microbiology</span>
+</td>
+<td>
+<span class="listing-author">Chelsea Rheannon Wood, Douaa Al Dhahri, Ibtesam Al Delfi, Neil Anthony Pickles, Rachel Sammons, Tony Worthington, Karina Wright, William Eustace Basil Johnson</span>
+</td>
+
+</tr>
+
+<tr data-index="46" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="213" data-listing-title-sort="Human mesenchymal stem cells stimulate EaHy926 endothelial cell migration: combined proteomic and in vitro analysis of the influence of donor-donor variability" data-listing-filename-sort="human-mesenchymal-stem-cells-stimulate-eahy926-endothelial-cell-migrat.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/human-mesenchymal-stem-cells-stimulate-eahy926-endothelial-cell-migrat.html" class="title listing-title">Human mesenchymal stem cells stimulate EaHy926 endothelial cell migration: combined proteomic and in vitro analysis of the influence of donor-donor variability</a>
+</td>
+<td>
+<span class="listing-venue">Journal of Stem Cells and Regenerative Medicine</span>
+</td>
+<td>
+<span class="listing-author">Merlin N.M. Walter, Nupur Kohli, Neelam Khan, Triin Major, Heidi Fuller, Karina Wright, Jan-Herman Kuiper, William E.B. Johnson</span>
+</td>
+
+</tr>
+
+<tr data-index="47" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="291" data-listing-title-sort="Murine Mesenchymal Stem Cells Exhibit a Restricted Repertoire of Functional Chemokine Receptors: Comparison with Human" data-listing-filename-sort="murine-mesenchymal-stem-cells-exhibit-a-restricted-repertoire-of-funct.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/murine-mesenchymal-stem-cells-exhibit-a-restricted-repertoire-of-funct.html" class="title listing-title">Murine Mesenchymal Stem Cells Exhibit a Restricted Repertoire of Functional Chemokine Receptors: Comparison with Human</a>
+</td>
+<td>
+<span class="listing-venue">PLoS ONE</span>
+</td>
+<td>
+<span class="listing-author">Giselle Chamberlain, Karina Wright, Antal Rot, Brian Ashton, Jim Middleton</span>
+</td>
+
+</tr>
+
+<tr data-index="48" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362888" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="382" data-listing-title-sort="Review of Outcomes Surrounding Meniscal Allograft Transplantation" data-listing-filename-sort="review-of-outcomes-surrounding-meniscal-allograft-transplantation.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/review-of-outcomes-surrounding-meniscal-allograft-transplantation.html" class="title listing-title">Review of Outcomes Surrounding Meniscal Allograft Transplantation</a>
+</td>
+<td>
+<span class="listing-venue">&nbsp;</span>
+</td>
+<td>
+<span class="listing-author">Martyn Snow</span>
+</td>
+
+</tr>
+
+<tr data-index="49" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362885" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="313" data-listing-title-sort="Development of a Human Synovial Joint-on-a-Chip Model" data-listing-filename-sort="development-of-a-human-synovial-joint-on-a-chip-model.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/development-of-a-human-synovial-joint-on-a-chip-model.html" class="title listing-title">Development of a Human Synovial Joint-on-a-Chip Model</a>
+</td>
+<td>
+<span class="listing-venue">&nbsp;</span>
+</td>
+<td>
+<span class="listing-author">Clare Thompson, Timothy Hopkins, Karina Wright, Martin Knight</span>
+</td>
+
+</tr>
+
+<tr data-index="50" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362891" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="65" data-listing-title-sort="The use of nontraditional approaches to the analysis of the effects of radiation on the system of protein phosphorylation in spleen lymphocytes" data-listing-filename-sort="the-use-of-nontraditional-approaches-to-the-analysis-of-the-effects-of.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/the-use-of-nontraditional-approaches-to-the-analysis-of-the-effects-of.html" class="title listing-title">The use of nontraditional approaches to the analysis of the effects of radiation on the system of protein phosphorylation in spleen lymphocytes</a>
+</td>
+<td>
+<span class="listing-venue">Radiatsionnaia biologiia, radioecologiia</span>
+</td>
+<td>
+<span class="listing-author">L I Ostapchenko, Oksana Kehoe, N E Kucherenko</span>
+</td>
+
+</tr>
+
+<tr data-index="51" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362881" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="213" data-listing-title-sort="A Comparison of High-Content Screening versus Manual Analysis to Assay the Effects of Mesenchymal Stem Cell–Conditioned Medium on Neurite Outgrowth In Vitro" data-listing-filename-sort="a-comparison-of-high-content-screening-versus-manual-analysis-to-assay.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/a-comparison-of-high-content-screening-versus-manual-analysis-to-assay.html" class="title listing-title">A Comparison of High-Content Screening versus Manual Analysis to Assay the Effects of Mesenchymal Stem Cell–Conditioned Medium on Neurite Outgrowth In Vitro</a>
+</td>
+<td>
+<span class="listing-venue">Journal of Biomolecular Screeening</span>
+</td>
+<td>
+<span class="listing-author">Karina Wright, Gareth J. Griffiths, William E.B. Johnson</span>
+</td>
+
+</tr>
+
+<tr data-index="52" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362881" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="315" data-listing-title-sort="A novel Tissue Engineering Approach for Meniscus Replacement Evaluated Utilising an Ovine Explant Model" data-listing-filename-sort="a-novel-tissue-engineering-approach-for-meniscus-replacement-evaluated.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/a-novel-tissue-engineering-approach-for-meniscus-replacement-evaluated.html" class="title listing-title">A novel Tissue Engineering Approach for Meniscus Replacement Evaluated Utilising an Ovine Explant Model</a>
+</td>
+<td>
+<span class="listing-venue">&nbsp;</span>
+</td>
+<td>
+<span class="listing-author">Karina Wright, Jingsong Wang, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="53" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="206" data-listing-title-sort="Murine Mesenchymal Stem Cell-Conditioned Medium Reduces Disease Severity and Immune Responses in Inflammatory Arthritis" data-listing-filename-sort="mesenchymal-stem-cell-conditioned-medium-reduces-disease-severity-and.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/mesenchymal-stem-cell-conditioned-medium-reduces-disease-severity-and.html" class="title listing-title">Murine Mesenchymal Stem Cell-Conditioned Medium Reduces Disease Severity and Immune Responses in Inflammatory Arthritis</a>
+</td>
+<td>
+<span class="listing-venue">Scientific Reports</span>
+</td>
+<td>
+<span class="listing-author">Alasdair G. Kay, Grace Long, George Tyler, Andrei Stefan, Stephen J. Broadfoot, Anna M. Piccinini, Jim Middleton, Oksana Kehoe</span>
+</td>
+
+</tr>
+
+<tr data-index="54" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362882" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="275" data-listing-title-sort="ADAMTS-4 activity in synovial fluid as a biomarker of inflammation and effusion" data-listing-filename-sort="adamts-4-activity-in-synovial-fluid-as-a-biomarker-of-inflammation-and.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/adamts-4-activity-in-synovial-fluid-as-a-biomarker-of-inflammation-and.html" class="title listing-title">ADAMTS-4 activity in synovial fluid as a biomarker of inflammation and effusion</a>
+</td>
+<td>
+<span class="listing-venue">osteoarthritis and cartilage</span>
+</td>
+<td>
+<span class="listing-author">Sally Roberts, Helena Evans, Karina Wright, Louw van Niekerk, Bruce Caterson, James B Richardson, Karadi Hari Sunil Kumar, Jan Herman Kuiper</span>
+</td>
+
+</tr>
+
+<tr data-index="55" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="312" data-listing-title-sort="Macroscopic Assessment of Articular Cartilage Quality Correlates with Histological Assessment of Subchondral Bone Health" data-listing-filename-sort="macroscopic-assessment-of-articular-cartilage-quality-correlates-with.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/macroscopic-assessment-of-articular-cartilage-quality-correlates-with.html" class="title listing-title">Macroscopic Assessment of Articular Cartilage Quality Correlates with Histological Assessment of Subchondral Bone Health</a>
+</td>
+<td>
+<span class="listing-venue">&nbsp;</span>
+</td>
+<td>
+<span class="listing-author">Timothy Hopkins, Karina Wright, Sally Roberts, Paul Jermin, Peter Denis Gallacher, Jan Herman Kuiper</span>
+</td>
+
+</tr>
+
+<tr data-index="56" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362883" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="147" data-listing-title-sort="Cell therapy for cartilage repair" data-listing-filename-sort="cell-therapy-for-cartilage-repair.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/cell-therapy-for-cartilage-repair.html" class="title listing-title">Cell therapy for cartilage repair</a>
+</td>
+<td>
+<span class="listing-venue">Emerging Topics in Life Sciences</span>
+</td>
+<td>
+<span class="listing-author">Charlotte Hulme, Jade Perry, Helen McCarthy, Karina Wright, Martyn Snow, Claire Mennan, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="57" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="403" data-listing-title-sort="Magnetic Resonance Imaging Parameters at 1 Year Correlate With Clinical Outcomes Up to 17 Years After Autologous Chondrocyte Implantation" data-listing-filename-sort="magnetic-resonance-imaging-parameters-at-1-year-correlate-with-clinica.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/magnetic-resonance-imaging-parameters-at-1-year-correlate-with-clinica.html" class="title listing-title">Magnetic Resonance Imaging Parameters at 1 Year Correlate With Clinical Outcomes Up to 17 Years After Autologous Chondrocyte Implantation</a>
+</td>
+<td>
+<span class="listing-venue">Orthopaedic Journal of Sports Medicine</span>
+</td>
+<td>
+<span class="listing-author">Helen McCarthy, Iain McCall, John Williams, Claire Mennan, Marit Dugard, James Richardson, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="58" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="277" data-listing-title-sort="Histological and Radiological Assessment of Endogenously Generated Repair Tissue In Vivo Following a Chondral Harvest" data-listing-filename-sort="histological-and-radiological-assessment-of-endogenously-generated-rep.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/histological-and-radiological-assessment-of-endogenously-generated-rep.html" class="title listing-title">Histological and Radiological Assessment of Endogenously Generated Repair Tissue In Vivo Following a Chondral Harvest</a>
+</td>
+<td>
+<span class="listing-venue">Cartilage</span>
+</td>
+<td>
+<span class="listing-author">Helen McCarthy, Bernhard Tins, Peter Gallacher, Paul Jermin, James Richardson, Jan Herman Kuiper, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="59" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362885" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="127" data-listing-title-sort="Chondrocyte Isolation and Expansion" data-listing-filename-sort="chondrocyte-isolation-and-expansion.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/chondrocyte-isolation-and-expansion.html" class="title listing-title">Chondrocyte Isolation and Expansion</a>
+</td>
+<td>
+<span class="listing-venue">Cartilage Tissue Engineering. Methods in Molecular Biology, vol 2598. Humana, New York, NY</span>
+</td>
+<td>
+<span class="listing-author">Paul Harrison, Timothy Hopkins, Charlotte Hulme, Helen McCarthy, Karina Wright</span>
+</td>
+
+</tr>
+
+<tr data-index="60" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="421" data-listing-title-sort="Human Intervertebral Disc Cells Promote Nerve Growth Over Substrata of Human Intervertebral Disc Aggrecan" data-listing-filename-sort="human-intervertebral-disc-cells-promote-nerve-growth-over-substrata-of.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/human-intervertebral-disc-cells-promote-nerve-growth-over-substrata-of.html" class="title listing-title">Human Intervertebral Disc Cells Promote Nerve Growth Over Substrata of Human Intervertebral Disc Aggrecan</a>
+</td>
+<td>
+<span class="listing-venue">Spine</span>
+</td>
+<td>
+<span class="listing-author">William E B Johnson, Sarit Sivan, Karina Wright, Stephen M Eisenstein, Alice Maroudas, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="61" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="251" data-listing-title-sort="Investigation of the blood proteome in response to spinal cord injury in rodent models" data-listing-filename-sort="investigation-of-the-blood-proteome-in-response-to-spinal-cord-injury.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/investigation-of-the-blood-proteome-in-response-to-spinal-cord-injury.html" class="title listing-title">Investigation of the blood proteome in response to spinal cord injury in rodent models</a>
+</td>
+<td>
+<span class="listing-venue">Spinal Cord</span>
+</td>
+<td>
+<span class="listing-author">Charlotte Hulme, Heidi Fuller, John Riddell, Sally Shirran, Catherine Botting, Aheed Osman, Karina Wright</span>
+</td>
+
+</tr>
+
+<tr data-index="62" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362889" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="209" data-listing-title-sort="Syndecan-3 regulates MSC adhesion, ERK and AKT signalling in vitro and its deletion enhances MSC efficacy in a model of inflammatory arthritis in vivo" data-listing-filename-sort="syndecan-3-regulates-msc-adhesion-erk-and-akt-signalling-in-vitro-and.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/syndecan-3-regulates-msc-adhesion-erk-and-akt-signalling-in-vitro-and.html" class="title listing-title">Syndecan-3 regulates MSC adhesion, ERK and AKT signalling in vitro and its deletion enhances MSC efficacy in a model of inflammatory arthritis in vivo</a>
+</td>
+<td>
+<span class="listing-venue">Nature - Scientific Reports</span>
+</td>
+<td>
+<span class="listing-author">Fiona Jones, Andrei Stefan, Alasdair Kay, Mairead Hyland, Rebecca Morgan, Nicholas Forsyth, Addolorata Pisconti, Oksana Kehoe</span>
+</td>
+
+</tr>
+
+<tr data-index="63" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362885" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="197" data-listing-title-sort="Extracellular Nm23H1 stimulates neurite outgrowth from dorsal root ganglia neurons in vitro independently of nerve growth factor supplementation or its nucleoside diphosphate kinase activity" data-listing-filename-sort="extracellular-nm23h1-stimulates-neurite-outgrowth-from-dorsal-root-gan.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/extracellular-nm23h1-stimulates-neurite-outgrowth-from-dorsal-root-gan.html" class="title listing-title">Extracellular Nm23H1 stimulates neurite outgrowth from dorsal root ganglia neurons in vitro independently of nerve growth factor supplementation or its nucleoside diphosphate kinase activity</a>
+</td>
+<td>
+<span class="listing-venue">Biochemical and Biophysical Research Communications</span>
+</td>
+<td>
+<span class="listing-author">Karina Wright, RJ.Seabright , A.Logan , AJ.Lilly , F.Khanim , C.M.Bunce , W.E.B.Johnson </span>
+</td>
+
+</tr>
+
+<tr data-index="64" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="321" data-listing-title-sort="Multilevel Modelling of Longitudinal Outcome Data 20 Years Post-Autologous Chondrocyte Implantation" data-listing-filename-sort="multilevel-modelling-of-longitudinal-outcome-data-20-years-post-autolo.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/multilevel-modelling-of-longitudinal-outcome-data-20-years-post-autolo.html" class="title listing-title">Multilevel Modelling of Longitudinal Outcome Data 20 Years Post-Autologous Chondrocyte Implantation</a>
+</td>
+<td>
+<span class="listing-venue">Orthopaedic Proceedings</span>
+</td>
+<td>
+<span class="listing-author">Karina Wright, Lauren Tierney, Mike Williams, Mateus Harrington, Jan Herman Kuiper, Peter Denis Gallacher, Paul Jermin, Martyn Snow, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="65" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="96" data-listing-title-sort="Orthobiologics: Osteoarthritis" data-listing-filename-sort="orthobiologics-osteoarthritis.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/orthobiologics-osteoarthritis.html" class="title listing-title">Orthobiologics: Osteoarthritis</a>
+</td>
+<td>
+<span class="listing-venue">Journal of Trauma &amp; Orthopaedics</span>
+</td>
+<td>
+<span class="listing-author">Iain R Murray, Martyn Snow, Cosimo De Bari, Andrew W McCaskie</span>
+</td>
+
+</tr>
+
+<tr data-index="66" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="213" data-listing-title-sort="Human Mesenchymal Stromal Cells Enhance Cartilage Healing in a Murine Joint Surface Injury Model" data-listing-filename-sort="human-mesenchymal-stromal-cells-enhance-cartilage-healing-in-a-murine.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/human-mesenchymal-stromal-cells-enhance-cartilage-healing-in-a-murine.html" class="title listing-title">Human Mesenchymal Stromal Cells Enhance Cartilage Healing in a Murine Joint Surface Injury Model</a>
+</td>
+<td>
+<span class="listing-venue">Cells</span>
+</td>
+<td>
+<span class="listing-author">Jade Perry, Anke Roelofs, Claire Mennan, Helen McCarthy, Alison Richmond, Susan Clark, Anna Riemen, Karina Wright, Cosimo De Bari, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="67" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362889" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="278" data-listing-title-sort="The developing landscape of diagnostic and prognostic biomarkers for spinal cord injury in cerebrospinal fluid and blood" data-listing-filename-sort="the-developing-landscape-of-diagnostic-and-prognostic-biomarkers-for-s.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/the-developing-landscape-of-diagnostic-and-prognostic-biomarkers-for-s.html" class="title listing-title">The developing landscape of diagnostic and prognostic biomarkers for spinal cord injury in cerebrospinal fluid and blood</a>
+</td>
+<td>
+<span class="listing-venue">Spinal Cord</span>
+</td>
+<td>
+<span class="listing-author">Charlotte Hulme, Sharon Brown, Heidi Fuller, John Riddell, Aheed Osman, Joy Roy Chowdhury, Naveen Kumar, Eustace Johnson</span>
+</td>
+
+</tr>
+
+<tr data-index="68" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362891" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="213" data-listing-title-sort="Therapeutic Effects of Hypoxic and Pro-Inflammatory Priming of Mesenchymal Stem Cell-Derived Extracellular Vesicles in Inflammatory Arthritis" data-listing-filename-sort="therapeutic-effects-of-hypoxic-and-pro-inflammatory-priming-of-mesench.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/therapeutic-effects-of-hypoxic-and-pro-inflammatory-priming-of-mesench.html" class="title listing-title">Therapeutic Effects of Hypoxic and Pro-Inflammatory Priming of Mesenchymal Stem Cell-Derived Extracellular Vesicles in Inflammatory Arthritis</a>
+</td>
+<td>
+<span class="listing-venue">International Journal of Molecular Sciences</span>
+</td>
+<td>
+<span class="listing-author">Alasdair Kay, Kane Treadwell, Paul Roach, Rebecca Morgan, Rhys Lodge, Mairead Hyland, Anna Piccinini, Nicholas Forsyth, Oksana Kehoe</span>
+</td>
+
+</tr>
+
+<tr data-index="69" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="260" data-listing-title-sort="Increased Production of Clusterin in Biopsies of Repair Tissue following Autologous Chondrocyte Implantation" data-listing-filename-sort="increased-production-of-clusterin-in-biopsies-of-repair-tissue-followi.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/increased-production-of-clusterin-in-biopsies-of-repair-tissue-followi.html" class="title listing-title">Increased Production of Clusterin in Biopsies of Repair Tissue following Autologous Chondrocyte Implantation</a>
+</td>
+<td>
+<span class="listing-venue">Cartilage</span>
+</td>
+<td>
+<span class="listing-author">Helen McCarthy, Jos Malda, James Richardson, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="70" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362889" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="406" data-listing-title-sort="The cell culture expansion of bone marrow stromal cells from humans with spinal cord injury: implications for future cell transplantation therapy" data-listing-filename-sort="the-cell-culture-expansion-of-bone-marrow-stromal-cells-from-humans-wi.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/the-cell-culture-expansion-of-bone-marrow-stromal-cells-from-humans-wi.html" class="title listing-title">The cell culture expansion of bone marrow stromal cells from humans with spinal cord injury: implications for future cell transplantation therapy</a>
+</td>
+<td>
+<span class="listing-venue">Spinal Cord</span>
+</td>
+<td>
+<span class="listing-author">Karina Wright, Wagih EI Masri, Aheed Osman, Sally Roberts, Jayesh Trivedi, Brian A. Ashton, William E.B. Johnson</span>
+</td>
+
+</tr>
+
+<tr data-index="71" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362892" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="392" data-listing-title-sort="Whole body tracking of superparamagnetic iron oxide nanoparticle-labelled cells – a rheumatoid arthritis mouse model" data-listing-filename-sort="whole-body-tracking-of-superparamagnetic-iron-oxide-nanoparticle-label.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/whole-body-tracking-of-superparamagnetic-iron-oxide-nanoparticle-label.html" class="title listing-title">Whole body tracking of superparamagnetic iron oxide nanoparticle-labelled cells – a rheumatoid arthritis mouse model</a>
+</td>
+<td>
+<span class="listing-venue">Stem Cell Research &amp; Therapy</span>
+</td>
+<td>
+<span class="listing-author">Hareklea Markides, Oksana Kehoe, Robert H Morris, Alicia J El Haj</span>
+</td>
+
+</tr>
+
+<tr data-index="72" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="202" data-listing-title-sort="Pro-Inflammatory Priming of Umbilical Cord Mesenchymal Stromal Cells Alters the Protein Cargo of Their Extracellular Vesicles" data-listing-filename-sort="pro-inflammatory-priming-of-umbilical-cord-mesenchymal-stromal-cells-a.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/pro-inflammatory-priming-of-umbilical-cord-mesenchymal-stromal-cells-a.html" class="title listing-title">Pro-Inflammatory Priming of Umbilical Cord Mesenchymal Stromal Cells Alters the Protein Cargo of Their Extracellular Vesicles</a>
+</td>
+<td>
+<span class="listing-venue">Cells</span>
+</td>
+<td>
+<span class="listing-author">Mairead Hyland, Claire Mennan, Emma Wilson, Aled Clayton, Oksana Kehoe</span>
+</td>
+
+</tr>
+
+<tr data-index="73" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="222" data-listing-title-sort="Psoriatic arthritis: review of potential biomarkers predicting response to TNF inhibitors" data-listing-filename-sort="psoriatic-arthritis-review-of-potential-biomarkers-predicting-response.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/psoriatic-arthritis-review-of-potential-biomarkers-predicting-response.html" class="title listing-title">Psoriatic arthritis: review of potential biomarkers predicting response to TNF inhibitors</a>
+</td>
+<td>
+<span class="listing-venue">Inflammopharmacology</span>
+</td>
+<td>
+<span class="listing-author">Anaïs Makos, Jan Herman Kuiper, Oksana Kehoe, Roshan Amarasena</span>
+</td>
+
+</tr>
+
+<tr data-index="74" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="312" data-listing-title-sort="Human Umbilical Cord-Derived Mesenchymal Stromal Cells Reduce Radiographic Osteoarthritis in an Ovine Model" data-listing-filename-sort="human-umbilical-cord-derived-mesenchymal-stromal-cells-reduce-radiogra.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/human-umbilical-cord-derived-mesenchymal-stromal-cells-reduce-radiogra.html" class="title listing-title">Human Umbilical Cord-Derived Mesenchymal Stromal Cells Reduce Radiographic Osteoarthritis in an Ovine Model</a>
+</td>
+<td>
+<span class="listing-venue">CARTILAGE</span>
+</td>
+<td>
+<span class="listing-author">Jade Perry, Claire Mennan, Paul Cool, Helen McCarthy, Karin Newell, Timothy Hopkins, Charlotte Hulme, Karina Wright, Frances Henson, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="75" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362884" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="207" data-listing-title-sort="Characterisation of synovial fluid and infrapatellar fat pad derived mesenchymal stromal cells: The influence of tissue source and inflammatory stimulus" data-listing-filename-sort="characterisation-of-synovial-fluid-and-infrapatellar-fat-pad-derived-m.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/characterisation-of-synovial-fluid-and-infrapatellar-fat-pad-derived-m.html" class="title listing-title">Characterisation of synovial fluid and infrapatellar fat pad derived mesenchymal stromal cells: The influence of tissue source and inflammatory stimulus</a>
+</td>
+<td>
+<span class="listing-venue">Scientific reports</span>
+</td>
+<td>
+<span class="listing-author">John Garcia, Karina Wright, Sally Roberts, Jan Herman Kuiper, Chas Mangham, James Richardson, Claire Mennan</span>
+</td>
+
+</tr>
+
+<tr data-index="76" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362889" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="248" data-listing-title-sort="The angiopoietin/Tie-2 system regulates pericyte survival and recruitment in diabetic retinopathy" data-listing-filename-sort="the-angiopoietin-tie-2-system-regulates-pericyte-survival-and-recruitm.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/the-angiopoietin-tie-2-system-regulates-pericyte-survival-and-recruitm.html" class="title listing-title">The angiopoietin/Tie-2 system regulates pericyte survival and recruitment in diabetic retinopathy</a>
+</td>
+<td>
+<span class="listing-venue">Investigative Ophthalmology &amp; Visual Science</span>
+</td>
+<td>
+<span class="listing-author">Jun Cai, Oksana Kehoe, Gill M Smith, Philip Hykin, Michael E Boulton</span>
+</td>
+
+</tr>
+
+<tr data-index="77" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362885" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="75" data-listing-title-sort="Effect of x-irradiation on the properties of cyclic AMP-dependent protein kinases from rat spleen lymphocytes" data-listing-filename-sort="effect-of-x-irradiation-on-the-properties-of-cyclic-amp-dependent-prot.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/effect-of-x-irradiation-on-the-properties-of-cyclic-amp-dependent-prot.html" class="title listing-title">Effect of x-irradiation on the properties of cyclic AMP-dependent protein kinases from rat spleen lymphocytes</a>
+</td>
+<td>
+<span class="listing-venue">Radiatsionnaia biologiia, radioecologiia</span>
+</td>
+<td>
+<span class="listing-author">L I Ostapchenko, Oksana Kehoe, L I Tomachinskaia, N E Kucherenko</span>
+</td>
+
+</tr>
+
+<tr data-index="78" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="221" data-listing-title-sort="Perlecan in the Natural and Cell Therapy Repair of Human Adult Articular Cartilage: Can Modifications in This Proteoglycan Be a Novel Therapeutic Approach?" data-listing-filename-sort="perlecan-in-the-natural-and-cell-therapy-repair-of-human-adult-articul.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/perlecan-in-the-natural-and-cell-therapy-repair-of-human-adult-articul.html" class="title listing-title">Perlecan in the Natural and Cell Therapy Repair of Human Adult Articular Cartilage: Can Modifications in This Proteoglycan Be a Novel Therapeutic Approach?</a>
+</td>
+<td>
+<span class="listing-venue">Biomolecules</span>
+</td>
+<td>
+<span class="listing-author">John Garcia, Helen McCarthy, Jan Herman Kuiper, James Melrose, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="79" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="293" data-listing-title-sort="Human Articular Chondrocytes Retain Their Phenotype in Sustained Hypoxia While Normoxia Promotes Their Immunomodulatory Potential" data-listing-filename-sort="human-articular-chondrocytes-retain-their-phenotype-in-sustained-hypox.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/human-articular-chondrocytes-retain-their-phenotype-in-sustained-hypox.html" class="title listing-title">Human Articular Chondrocytes Retain Their Phenotype in Sustained Hypoxia While Normoxia Promotes Their Immunomodulatory Potential</a>
+</td>
+<td>
+<span class="listing-venue">Cartilage</span>
+</td>
+<td>
+<span class="listing-author">Claire Mennan, John Garcia, Helen McCarthy, Sharon Owen, Jade Perry, Karina Wright, Robin Banerjee, James Richardson, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="80" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="294" data-listing-title-sort="Juvenile Chondrocytes: Novel Alternatives for Allogeneic Cell Therapy?" data-listing-filename-sort="juvenile-chondrocytes-novel-alternatives-for-allogeneic-cell-therapy.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/juvenile-chondrocytes-novel-alternatives-for-allogeneic-cell-therapy.html" class="title listing-title">Juvenile Chondrocytes: Novel Alternatives for Allogeneic Cell Therapy?</a>
+</td>
+<td>
+<span class="listing-venue">&nbsp;</span>
+</td>
+<td>
+<span class="listing-author">Charlotte Hulme, John Garcia, Robert Freeman, Nigel Kiely, Derfel Williams, Jonathan Wright, Karina Wright</span>
+</td>
+
+</tr>
+
+<tr data-index="81" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362882" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="314" data-listing-title-sort="Assessing Allogeneic Chondroprogenitor Manufacture in Xeno-free and Serum-free Media" data-listing-filename-sort="assessing-allogeneic-chondroprogenitor-manufacture-in-xeno-free-and-se.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/assessing-allogeneic-chondroprogenitor-manufacture-in-xeno-free-and-se.html" class="title listing-title">Assessing Allogeneic Chondroprogenitor Manufacture in Xeno-free and Serum-free Media</a>
+</td>
+<td>
+<span class="listing-venue">Osteoarthritis and Cartilage (OARSI 2023 abstract)</span>
+</td>
+<td>
+<span class="listing-author">Charlotte Hulme, Sophie Bailey, Timothy Hopkins, Helen McCarthy, Ilyas Khan, Martyn Snow, Karina Wright, *SB and CHH joint first authors</span>
+</td>
+
+</tr>
+
+<tr data-index="82" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="95" data-listing-title-sort="Isolation and Characterisation of Mesenchymal Stem Cells from Different Regions of the Human Umbilical Cord" data-listing-filename-sort="isolation-and-characterisation-of-mesenchymal-stem-cells-from-differen.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/isolation-and-characterisation-of-mesenchymal-stem-cells-from-differen.html" class="title listing-title">Isolation and Characterisation of Mesenchymal Stem Cells from Different Regions of the Human Umbilical Cord</a>
+</td>
+<td>
+<span class="listing-venue">Biomed research international</span>
+</td>
+<td>
+<span class="listing-author">Claire Mennan, Karina Wright, Atanu Bhattacharjee, Birender Balain, James Richardson, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="83" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362882" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="451" data-listing-title-sort="An initial investigation into endothelial CC chemokine expression in the human rheumatoid synovium" data-listing-filename-sort="an-initial-investigation-into-endothelial-cc-chemokine-expression-in-t.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/an-initial-investigation-into-endothelial-cc-chemokine-expression-in-t.html" class="title listing-title">An initial investigation into endothelial CC chemokine expression in the human rheumatoid synovium</a>
+</td>
+<td>
+<span class="listing-venue">Cytokine</span>
+</td>
+<td>
+<span class="listing-author">Lisa Rump, Derek L Mattey, Oksana Kehoe, Jim Middleton</span>
+</td>
+
+</tr>
+
+<tr data-index="84" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="53" data-listing-title-sort="Increased circulating Dickkopf-1 in Paget's disease of bone" data-listing-filename-sort="increased-circulating-dickkopf-1-in-paget-s-disease-of-bone.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/increased-circulating-dickkopf-1-in-paget-s-disease-of-bone.html" class="title listing-title">Increased circulating Dickkopf-1 in Paget’s disease of bone</a>
+</td>
+<td>
+<span class="listing-venue">Clinical Biochemistry</span>
+</td>
+<td>
+<span class="listing-author">Michael Marshall, Sally Evans, Christopher Sharp, Diane Powell, Helen McCarthy, Michael Davie</span>
+</td>
+
+</tr>
+
+<tr data-index="85" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362889" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="273" data-listing-title-sort="Syndecan-3 is selectively pro-inflammatory in the joint and contributes to antigen-induced arthritis in mice" data-listing-filename-sort="syndecan-3-is-selectively-pro-inflammatory-in-the-joint-and-contribute.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/syndecan-3-is-selectively-pro-inflammatory-in-the-joint-and-contribute.html" class="title listing-title">Syndecan-3 is selectively pro-inflammatory in the joint and contributes to antigen-induced arthritis in mice</a>
+</td>
+<td>
+<span class="listing-venue">Arthritis Research &amp; Therapy</span>
+</td>
+<td>
+<span class="listing-author">Oksana Kehoe, Neena Kalia, Sophie King, Andrew Eustace, Charlotte Boyes, Ofer Reizes, Anwen Williams, Angela Patterson, Jim Middleton</span>
+</td>
+
+</tr>
+
+<tr data-index="86" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362881" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="112" data-listing-title-sort="A computational approach to quantifying axon regeneration in the presence of mesenchymal stem cells (MSCs)" data-listing-filename-sort="a-computational-approach-to-quantifying-axon-regeneration-in-the-prese.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/a-computational-approach-to-quantifying-axon-regeneration-in-the-prese.html" class="title listing-title">A computational approach to quantifying axon regeneration in the presence of mesenchymal stem cells (MSCs)</a>
+</td>
+<td>
+<span class="listing-venue">2013 6th International IEEE/EMBS Conference on Neural Engineering (NER)</span>
+</td>
+<td>
+<span class="listing-author">Ka-Po Lam, Katy Dempsey, Smith WA, Karina Wright, Wagih EI Masri, James Richardson</span>
+</td>
+
+</tr>
+
+<tr data-index="87" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362885" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="136" data-listing-title-sort="Efficacy and safety of autologous cell therapies for knee cartilage defects (autologous stem cells, chondrocytes or the two): randomized controlled trial design" data-listing-filename-sort="efficacy-and-safety-of-autologous-cell-therapies-for-knee-cartilage-de.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/efficacy-and-safety-of-autologous-cell-therapies-for-knee-cartilage-de.html" class="title listing-title">Efficacy and safety of autologous cell therapies for knee cartilage defects (autologous stem cells, chondrocytes or the two): randomized controlled trial design</a>
+</td>
+<td>
+<span class="listing-venue">Regenerative Medicine</span>
+</td>
+<td>
+<span class="listing-author">James Richardson, Karina Wright, Johanna Wales, Jan Herman Kuiper, Helen McCarthy, Peter Gallacher, Paul Harrison, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="88" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="218" data-listing-title-sort="Mesenchymal stem cell-conditioned medium accelerates skin wound healing: An in vitro study of fibroblast and keratinocyte scratch assays" data-listing-filename-sort="mesenchymal-stem-cell-conditioned-medium-accelerates-skin-wound-healin.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/mesenchymal-stem-cell-conditioned-medium-accelerates-skin-wound-healin.html" class="title listing-title">Mesenchymal stem cell-conditioned medium accelerates skin wound healing: An in vitro study of fibroblast and keratinocyte scratch assays</a>
+</td>
+<td>
+<span class="listing-venue">Experimental Cell Research</span>
+</td>
+<td>
+<span class="listing-author">Merlin N.M. Walter, Karina Wright, Heidi Fuller, Sheila MacNeil, William E.B. Johnson</span>
+</td>
+
+</tr>
+
+<tr data-index="89" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362880" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="196" data-listing-title-sort="A chemokine self-presentation mechanism involving formation of endothelial surface microstructures" data-listing-filename-sort="a-chemokine-self-presentation-mechanism-involving-formation-of-endothe.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/a-chemokine-self-presentation-mechanism-involving-formation-of-endothe.html" class="title listing-title">A chemokine self-presentation mechanism involving formation of endothelial surface microstructures</a>
+</td>
+<td>
+<span class="listing-venue">The Journal of Immunology</span>
+</td>
+<td>
+<span class="listing-author">Catherine Whittall, Oksana Kehoe, Sophie King, Antal Rot, Angela Patterson, Jim Middleton</span>
+</td>
+
+</tr>
+
+<tr data-index="90" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="315" data-listing-title-sort="Phenotypic Characterisation of Regional Human Meniscus Progenitor Cells" data-listing-filename-sort="phenotypic-characterisation-of-regional-human-meniscus-progenitor-cell.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/phenotypic-characterisation-of-regional-human-meniscus-progenitor-cell.html" class="title listing-title">Phenotypic Characterisation of Regional Human Meniscus Progenitor Cells</a>
+</td>
+<td>
+<span class="listing-venue">Frontiers in Bioengineering and Biotechnology</span>
+</td>
+<td>
+<span class="listing-author">Karina Wright, Jingsong Wang, Peter Denis Gallacher, Zhanfeng Cui, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="91" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362889" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="297" data-listing-title-sort="The Importance of ACI-Position in the context of other methods/unmet needs in larger defects" data-listing-filename-sort="the-importance-of-aci-position-in-the-context-of-other-methods-unmet-n.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/the-importance-of-aci-position-in-the-context-of-other-methods-unmet-n.html" class="title listing-title">The Importance of ACI-Position in the context of other methods/unmet needs in larger defects</a>
+</td>
+<td>
+<span class="listing-venue">&nbsp;</span>
+</td>
+<td>
+<span class="listing-author">Martyn Snow</span>
+</td>
+
+</tr>
+
+<tr data-index="92" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362886" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="210" data-listing-title-sort="High content and high throughput screening to assess the angiogenic and neurogenic actions of mesenchymal stem cells in vitro" data-listing-filename-sort="high-content-and-high-throughput-screening-to-assess-the-angiogenic-an.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/high-content-and-high-throughput-screening-to-assess-the-angiogenic-an.html" class="title listing-title">High content and high throughput screening to assess the angiogenic and neurogenic actions of mesenchymal stem cells in vitro</a>
+</td>
+<td>
+<span class="listing-venue">Experimental Cell Research</span>
+</td>
+<td>
+<span class="listing-author">Jennifer J.Bara, Sarah Turner, Sally Roberts, Gareth Griffiths, Rod Benson, Jayesh M.Trivedi, Karina Wright</span>
+</td>
+
+</tr>
+
+<tr data-index="93" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362889" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="48" data-listing-title-sort="The effect of different doses of ionizing radiation on the functional activity and mechanisms of the activation of the lymphoid cells from the spleen and thymus of rats exposed to a stimulating signal" data-listing-filename-sort="the-effect-of-different-doses-of-ionizing-radiation-on-the-functional.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/the-effect-of-different-doses-of-ionizing-radiation-on-the-functional.html" class="title listing-title">The effect of different doses of ionizing radiation on the functional activity and mechanisms of the activation of the lymphoid cells from the spleen and thymus of rats exposed to a stimulating signal</a>
+</td>
+<td>
+<span class="listing-venue">Radiatsionnaia biologiia, radioecologiia</span>
+</td>
+<td>
+<span class="listing-author">M V Ruchko, L I Ostapchenko, Oksana Kehoe, N E Kucherenko</span>
+</td>
+
+</tr>
+
+<tr data-index="94" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362882" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="218" data-listing-title-sort="An In Vitro System to Study the Effect of Subchondral Bone Health on Articular Cartilage Repair in Humans" data-listing-filename-sort="an-in-vitro-system-to-study-the-effect-of-subchondral-bone-health-on-a.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/an-in-vitro-system-to-study-the-effect-of-subchondral-bone-health-on-a.html" class="title listing-title">An In Vitro System to Study the Effect of Subchondral Bone Health on Articular Cartilage Repair in Humans</a>
+</td>
+<td>
+<span class="listing-venue">Cells</span>
+</td>
+<td>
+<span class="listing-author">Timothy Hopkins, Karina Wright, Nicola Kuiper, Sally Roberts, Paul Jermin, Pete Gallacher, Jan Herman Kuiper</span>
+</td>
+
+</tr>
+
+<tr data-index="95" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362889" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="361" data-listing-title-sort="Spinal motor neurite outgrowth over glial scar inhibitors is enhanced by coculture with bone marrow stromal cells" data-listing-filename-sort="spinal-motor-neurite-outgrowth-over-glial-scar-inhibitors-is-enhanced.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/spinal-motor-neurite-outgrowth-over-glial-scar-inhibitors-is-enhanced.html" class="title listing-title">Spinal motor neurite outgrowth over glial scar inhibitors is enhanced by coculture with bone marrow stromal cells</a>
+</td>
+<td>
+<span class="listing-venue">The Spine Journal</span>
+</td>
+<td>
+<span class="listing-author">Karina Wright, Kenzo Uchida, Jennifer J.Bara, Sally Roberts, Wagih El Masri, William E.B. Johnson</span>
+</td>
+
+</tr>
+
+<tr data-index="96" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362885" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="206" data-listing-title-sort="Chondrogenic Potency Analyses of Donor-Matched Chondrocytes and Mesenchymal Stem Cells Derived from Bone Marrow, Infrapatellar Fat Pad, and Subcutaneous Fat" data-listing-filename-sort="chondrogenic-potency-analyses-of-donor-matched-chondrocytes-and-mesenc.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/chondrogenic-potency-analyses-of-donor-matched-chondrocytes-and-mesenc.html" class="title listing-title">Chondrogenic Potency Analyses of Donor-Matched Chondrocytes and Mesenchymal Stem Cells Derived from Bone Marrow, Infrapatellar Fat Pad, and Subcutaneous Fat</a>
+</td>
+<td>
+<span class="listing-venue">Stem Cell International</span>
+</td>
+<td>
+<span class="listing-author">John Garcia, Claire Mennan, Helen McCarthy, Sally Roberts, James Richardson, Karina Wright</span>
+</td>
+
+</tr>
+
+<tr data-index="97" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="256" data-listing-title-sort="Novel Anti-Inflammatory Peptides Based on Chemokine-Glycosaminoglycan Interactions Reduce Leukocyte Migration and Disease Severity in a Model of Rheumatoid Arthritis" data-listing-filename-sort="novel-anti-inflammatory-peptides-based-on-chemokine-glycosaminoglycan.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/novel-anti-inflammatory-peptides-based-on-chemokine-glycosaminoglycan.html" class="title listing-title">Novel Anti-Inflammatory Peptides Based on Chemokine-Glycosaminoglycan Interactions Reduce Leukocyte Migration and Disease Severity in a Model of Rheumatoid Arthritis</a>
+</td>
+<td>
+<span class="listing-venue">The Journal of Immunology</span>
+</td>
+<td>
+<span class="listing-author">Emily F McNaughton, Andrew D Eustace, Sophie King, Richard B Sessions, Alasdair Kay, Michele Farris, Robert Broadbridge, Oksana Kehoe, Andreas J Kungl, Jim Middleton</span>
+</td>
+
+</tr>
+
+<tr data-index="98" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362889" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="191" data-listing-title-sort="ST2-Conditioned Medium Fosters Dorsal Horn Cell Excitability and Synaptic Transmission in Cultured Mouse Spinal Cord" data-listing-filename-sort="st2-conditioned-medium-fosters-dorsal-horn-cell-excitability-and-synap.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/st2-conditioned-medium-fosters-dorsal-horn-cell-excitability-and-synap.html" class="title listing-title">ST2-Conditioned Medium Fosters Dorsal Horn Cell Excitability and Synaptic Transmission in Cultured Mouse Spinal Cord</a>
+</td>
+<td>
+<span class="listing-venue">Stem Cell Reviews and Reports</span>
+</td>
+<td>
+<span class="listing-author">Esri H Juárez, Chelsea R Wood, Rebecca Davies, Oksana Kehoe, William E B Johnson, Adalberto Merighi, Francesco Ferrini</span>
+</td>
+
+</tr>
+
+<tr data-index="99" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362891" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="208" data-listing-title-sort="Therapeutic Benefit for Late, but Not Early, Passage Mesenchymal Stem Cells on Pain Behaviour in an Animal Model of Osteoarthritis" data-listing-filename-sort="therapeutic-benefit-for-late-but-not-early-passage-mesenchymal-stem-ce.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/therapeutic-benefit-for-late-but-not-early-passage-mesenchymal-stem-ce.html" class="title listing-title">Therapeutic Benefit for Late, but Not Early, Passage Mesenchymal Stem Cells on Pain Behaviour in an Animal Model of Osteoarthritis</a>
+</td>
+<td>
+<span class="listing-venue">Srem Cells International</span>
+</td>
+<td>
+<span class="listing-author">Victoria Chapman, Hareklea Markides, Devi Rani Sagar, Luting Xu, James J Burston , Paul Mapp, Alasdair Kay, Robert H Morris, Oksana Kehoe, Alicia J El Haj</span>
+</td>
+
+</tr>
+
+<tr data-index="100" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362889" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="205" data-listing-title-sort="Temporal Analyses of the Response of Intervertebral Disc Cells and Mesenchymal Stem Cells to Nutrient Deprivation" data-listing-filename-sort="temporal-analyses-of-the-response-of-intervertebral-disc-cells-and-mes.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/temporal-analyses-of-the-response-of-intervertebral-disc-cells-and-mes.html" class="title listing-title">Temporal Analyses of the Response of Intervertebral Disc Cells and Mesenchymal Stem Cells to Nutrient Deprivation</a>
+</td>
+<td>
+<span class="listing-venue">Stem Cells International</span>
+</td>
+<td>
+<span class="listing-author">Sarah A. Turner, Karina Wright, Philip N. Jones, Birender Balain, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="101" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362885" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="154" data-listing-title-sort="Concise Review: Bone Marrow for the Treatment of Spinal Cord Injury: Mechanisms and Clinical Applications" data-listing-filename-sort="concise-review-bone-marrow-for-the-treatment-of-spinal-cord-injury-mec.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/concise-review-bone-marrow-for-the-treatment-of-spinal-cord-injury-mec.html" class="title listing-title">Concise Review: Bone Marrow for the Treatment of Spinal Cord Injury: Mechanisms and Clinical Applications</a>
+</td>
+<td>
+<span class="listing-venue">Stem Cells</span>
+</td>
+<td>
+<span class="listing-author">Karina Wright, Wagih El Masri, Aheed Osman, Joy Chowdhury, William E. B. Johnson</span>
+</td>
+
+</tr>
+
+<tr data-index="102" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362884" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="310" data-listing-title-sort="Characterisation of mesenchymal stromal cells isolated from bone marrow aspirate concentrate" data-listing-filename-sort="characterisation-of-mesenchymal-stromal-cells-isolated-from-bone-marro.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/characterisation-of-mesenchymal-stromal-cells-isolated-from-bone-marro.html" class="title listing-title">Characterisation of mesenchymal stromal cells isolated from bone marrow aspirate concentrate</a>
+</td>
+<td>
+<span class="listing-venue">&nbsp;</span>
+</td>
+<td>
+<span class="listing-author">Tian Lan, Karina Wright, Nilesh Makwana, Andrew Bing, Charlotte Hulme, Helen McCarthy</span>
+</td>
+
+</tr>
+
+<tr data-index="103" data-categories="Q29uZmVyZW5jZSUyMHBhcGVy" data-listing-date-sort="1246665600000" data-listing-file-modified-sort="1796997362889" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="314" data-listing-title-sort="Severity of Synovitis and Macrophage Phenotypes in Knee Cartilage Defect and Osteoarthritis Cohorts" data-listing-filename-sort="severity-of-synovitis-and-macrophage-phenotypes-in-knee-cartilage-defe.qmd">
+<td>
+<span class="listing-date">2009</span>
+</td>
+<td>
+<a href="./publications/severity-of-synovitis-and-macrophage-phenotypes-in-knee-cartilage-defe.html" class="title listing-title">Severity of Synovitis and Macrophage Phenotypes in Knee Cartilage Defect and Osteoarthritis Cohorts</a>
+</td>
+<td>
+<span class="listing-venue">&nbsp;</span>
+</td>
+<td>
+<span class="listing-author">Timothy Hopkins, Karina Wright, John Garcia, Jade Perry, Paul Jermin, Peter Denis Gallacher, Sally Roberts</span>
+</td>
+
+</tr>
+
+<tr data-index="104" data-categories="Sm91cm5hbCUyMGFydGljbGU=" data-listing-date-sort="1222041600000" data-listing-file-modified-sort="1796997362887" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="170" data-listing-title-sort="Platelet-derived growth factor stimulates osteoprotegerin production in osteoblastic cells" data-listing-filename-sort="platelet-derived-growth-factor-stimulates-osteoprotegerin-production-i.qmd">
+<td>
+<span class="listing-date">2008</span>
+</td>
+<td>
+<a href="./publications/platelet-derived-growth-factor-stimulates-osteoprotegerin-production-i.html" class="title listing-title">Platelet-derived growth factor stimulates osteoprotegerin production in osteoblastic cells</a>
+</td>
+<td>
+<span class="listing-venue">Journal of cellular physiology</span>
+</td>
+<td>
+<span class="listing-author">Helen McCarthy, John Williams, Michael Davie, Michael Marshall</span>
+</td>
+
+</tr>
+
+</tbody>
+</table>
+<div class="listing-no-matching d-none">No matching items</div>
+<nav id="listing-pagination" class="listing-pagination" aria-label="Page Navigation">
+  <ul class="pagination"></ul>
+</nav>
+</div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/mgodwin777\.github\.io\/Oskor_quarto_website\/");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>© 2026 Oswestry Keele Orthopaedic Research group (OsKOR)</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="https://www.rjah.nhs.uk/">
+<p>RJAH Orthopaedic Hospital</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://www.keele.ac.uk/pharmacy-bioengineering/">
+<p>Keele University</p>
+</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>
