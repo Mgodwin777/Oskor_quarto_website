@@ -1,0 +1,19 @@
+---
+title: "Publications"
+page-layout: full
+description: "Papers, reviews, conference abstracts and book chapters from the group. Search by title, author or journal."
+listing:
+  contents: publications
+  type: table
+  sort: "date desc"
+  fields: [date, title, venue, author]
+  field-display-names:
+    date: "Year"
+    venue: "Journal"
+    author: "Authors"
+  date-format: "YYYY"
+  page-size: 25
+  sort-ui: true
+  filter-ui: true
+  categories: false
+---

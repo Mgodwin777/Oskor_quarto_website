@@ -1,0 +1,24 @@
+---
+title: Increased circulating Dickkopf-1 in Paget's disease of bone
+date: '2009-07-04'
+author:
+- Michael Marshall
+- Sally Evans
+- Christopher Sharp
+- Diane Powell
+- Helen McCarthy
+- Michael Davie
+categories:
+- Journal article
+title-block-banner: false
+venue: Clinical Biochemistry
+description: Clinical Biochemistry
+---
+
+*Clinical Biochemistry*
+
+[DOI: 10.1016/j.clinbiochem.2009.04.007](https://doi.org/10.1016/j.clinbiochem.2009.04.007){.btn .btn-outline-primary .btn-sm} [PDF](https://www.sciencedirect.com/science/article/abs/pii/S0009912009001866?via%3Dihub){.btn .btn-outline-primary .btn-sm}
+
+## Abstract
+
+Dickkopf-1 (Dkk-1) is a secreted inhibitor of Wnt signaling which in adults regulates bone turnover. Dkk-1 over-production is implicated in osteolytic disease where it inhibits bone formation and stimulates bone breakdown. Recently it was reported that osteoblastic cells from Paget's disease of bone (PDB) over-expressed Dkk-1.

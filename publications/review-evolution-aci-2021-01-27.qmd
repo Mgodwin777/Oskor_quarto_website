@@ -1,0 +1,21 @@
+---
+title: 'Regenerative Medicine: A Review of the Evolution of Autologous Chondrocyte Implantation (ACI) Therapy'
+date: '2019-03-09'
+author:
+- Rebecca Davies
+- Nicola Kuiper
+categories:
+- Journal article
+image: review-evolution-aci-2021-01-27/featured.jpg
+title-block-banner: false
+venue: Bioengineering
+description: Bioengineering
+---
+
+*Bioengineering*
+
+[DOI: 10.3390/bioengineering6010022](https://doi.org/10.3390/bioengineering6010022){.btn .btn-outline-primary .btn-sm} [PDF](https://www.mdpi.com/2306-5354/6/1/22){.btn .btn-outline-primary .btn-sm}
+
+## Abstract
+
+Articular cartilage is composed of chondrons within a territorial matrix surrounded by a highly organized extracellular matrix comprising collagen II fibrils, proteoglycans, glycosaminoglycans, and non-collagenous proteins. Damaged articular cartilage has a limited potential for healing and untreated defects often progress to osteoarthritis. High hopes have been pinned on regenerative medicine strategies to meet the challenge of preventing progress to late osteoarthritis. One such strategy, autologous chondrocyte implantation (ACI), was first reported in 1994 as a treatment for deep focal articular cartilage defects. ACI has since evolved to become a worldwide well-established surgical technique. For ACI, chondrocytes are harvested from the lesser weight bearing edge of the joint by arthroscopy, their numbers expanded in monolayer culture for at least four weeks, and then re-implanted in the damaged region under a natural or synthetic membrane via an open joint procedure. We consider the evolution of ACI to become an established cell therapy, its current limitations, and on-going strategies to improve its efficacy. The most promising developments involving cells and natural or synthetic biomaterials will be highlighted.

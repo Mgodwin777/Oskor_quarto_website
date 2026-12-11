@@ -1,0 +1,24 @@
+---
+title: Isolation and Characterisation of Mesenchymal Stem Cells from Different Regions of the Human Umbilical Cord
+date: '2009-07-04'
+author:
+- Claire Mennan
+- Karina Wright
+- Atanu Bhattacharjee
+- Birender Balain
+- James Richardson
+- Sally Roberts
+categories:
+- Journal article
+title-block-banner: false
+venue: Biomed research international
+description: Biomed research international
+---
+
+*Biomed research international*
+
+[DOI: 10.1155/2013/916136](https://doi.org/10.1155/2013/916136){.btn .btn-outline-primary .btn-sm} [PDF](https://downloads.hindawi.com/journals/bmri/2013/916136.pdf){.btn .btn-outline-primary .btn-sm}
+
+## Abstract
+
+Umbilical cords as a source of stem cells are of increasing interest for cell therapies as they present little ethical consideration and are reported to contain immune privileged cells which may be suitable for allogeneic based therapies. Mesenchymal stem cells (MSCs) sourced from several different cord regions, including artery, vein, cord lining, and Wharton’s jelly, are described in the literature. However, no one study has yet isolated and characterised MSCs from all regions of the same cord to determine the most suitable cells for cell based therapeutics.

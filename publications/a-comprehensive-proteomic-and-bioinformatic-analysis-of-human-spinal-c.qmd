@@ -1,0 +1,29 @@
+---
+title: A comprehensive proteomic and bioinformatic analysis of human spinal cord injury plasma identifies proteins associated with the complement cascade and liver function as potential prognostic indicators of neurological outcome
+date: '2024-05-31'
+author:
+- Mateus Harrington
+- Paul Cool
+- Charlotte Hulme
+- Jessica Fisher-Stokes
+- Mandy Peffers
+- Wagih El Masri
+- Aheed Osman
+- Joy Roy Chowdhury
+- Naveen Kumar
+- Srinivasa Budithi
+- Karina Wright
+categories:
+- Journal article
+title-block-banner: false
+venue: 'Journal of Neurotrauma'
+description: 'Journal of Neurotrauma'
+---
+
+*Journal of Neurotrauma*
+
+[DOI: 10.1089/neu.2023.0064](https://doi.org/10.1089/neu.2023.0064){.btn .btn-outline-primary .btn-sm}
+
+## Abstract
+
+Spinal Cord Injury (SCI) is a major cause of disability, with complications post-injury often leading to life-long health issues with need of extensive treatment. Neurological outcome post-SCI can be variable and difficult to predict, particularly in incomplete injured patients. The identification of specific SCI biomarkers in blood, may be able to improve prognostics in the field. This study has utilised proteomic and bioinformatics methodologies to investigate differentially expressed proteins in plasma samples across human SCI cohorts with the aim of identifying candidate prognostic biomarkers and biological pathway alterations that relate to neurological outcome. The data demonstrated proteomic differences between the SCI improver and non-improver cohorts, with the results from two independent approaches supporting each other and identifying 79 and 87 differences in total between the groups. Bioinformatics analyses revealed that the majority of differentially abundant proteins were components of the complement cascade and most interacted directly with the liver. Additional investigations into the chronology of these proteins, and their levels in other tissues (cerebrospinal fluid in particular) are needed to better understand the underlying pathophysiology, including any potentially modifiable targets.

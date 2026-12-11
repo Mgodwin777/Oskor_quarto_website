@@ -1,9 +1,26 @@
 ---
-title: "About"
+title: "Contact"
 ---
 
-About this site
+::: {.contact-grid}
+::: {}
+### Get in touch
 
-```{r}
-1 + 1
-```
+<i class="bi bi-geo-alt"></i> **The Robert Jones and Agnes Hunt Orthopaedic Hospital NHS Foundation Trust**<br>
+ARC/TORCH buildings<br>
+Oswestry, SY10 7AG<br>
+United Kingdom
+
+<i class="bi bi-envelope"></i> [karina.wright1@nhs.net](mailto:karina.wright1@nhs.net)
+
+<i class="bi bi-telephone"></i> +44 1691 404664
+
+<i class="bi bi-clock"></i> Weekdays 09:00 – 17:00
+
+<i class="bi bi-twitter-x"></i> [@CellTherapyRJAH](https://twitter.com/CellTherapyRJAH)
+:::
+
+::: {}
+<iframe title="Map of RJAH Orthopaedic Hospital" src="https://www.openstreetmap.org/export/embed.html?bbox=-3.045%2C52.878%2C-3.022%2C52.891&amp;layer=mapnik&amp;marker=52.884422%2C-3.033414" loading="lazy"></iframe>
+:::
+:::

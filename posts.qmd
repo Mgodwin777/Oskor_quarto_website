@@ -1,0 +1,10 @@
+---
+title: "Posts"
+description: "Guides and articles written by members of the group."
+listing:
+  contents: posts
+  type: default
+  sort: "date desc"
+  fields: [image, date, title, description, author]
+  categories: true
+---

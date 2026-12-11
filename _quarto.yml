@@ -1,20 +1,65 @@
 project:
   type: website
+  output-dir: _site
+  resources:
+    - images/
+
 website:
-  title: "Website_OSKOR"
+  title: "OsKOR"
+  description: "Oswestry Keele Orthopaedic Research group — RJAH Orthopaedic Hospital and Keele University"
+  site-url: "https://mgodwin777.github.io/Oskor_quarto_website/"
+  repo-url: "https://github.com/Mgodwin777/Oskor_quarto_website"
+  favicon: images/logo.png
+  search: true
   navbar:
+    logo: images/logo.png
+    logo-alt: "OsKOR logo"
+    title: false
     left:
       - href: index.qmd
         text: Home
-      - href: about.qmd
-        text: About
       - href: people.qmd
-        text: People
+        text: Team
+      - text: Research
+        menu:
+          - href: projects.qmd
+            text: Projects
+          - href: publications.qmd
+            text: Publications
+          - href: equipment.qmd
+            text: Equipment
+      - text: News
+        menu:
+          - href: events.qmd
+            text: Events
+          - href: posts.qmd
+            text: Posts
+      - href: vacancies.qmd
+        text: Vacancies
+      - href: about.qmd
+        text: Contact
+    right:
+      - icon: twitter-x
+        href: https://twitter.com/CellTherapyRJAH
+        aria-label: OsKOR on X/Twitter
+  page-footer:
+    left: "© 2026 Oswestry Keele Orthopaedic Research group (OsKOR)"
+    right:
+      - text: "RJAH Orthopaedic Hospital"
+        href: https://www.rjah.nhs.uk/
+      - text: "Keele University"
+        href: https://www.keele.ac.uk/pharmacy-bioengineering/
+
 format:
   html:
     theme:
       - cosmo
-      - brand
+      - theme.scss
     css: styles.css
-    toc: true
+    toc: false
+    link-external-newwindow: true
+
+execute:
+  freeze: auto
+
 editor: visual

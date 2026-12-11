@@ -1,33 +1,21 @@
 ---
-title: "Sharon Owen"
-draft: false
-role: Research technician
-bio: One sentence summary goes here.
-interests:
-  - Biology & pathology of musculoskeletal disorders, particularly in the intervertebral disc
-  - Biomarker research for spinal cord injury patients
-  - Disease mechanisms in spinal muscular atrophy
+title: Sharon Owen
+subtitle: Research technician
+group: Support team
+order: 2008
 email: sharon.owen12@nhs.net
-organizations:
-  - name: Keele University
-    url: 'https://www.keele.ac.uk/pharmacy-bioengineering/'
-education:
-  courses:
-    - course: PhD in Research Biolog
-      institution: University College Chester
-      year: 2004
-    - course: BSc in Biochemistry
-      institution: Liverpool University
-      year: 1997
-social:
+image: images/sharon_owen.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
   - icon: envelope
-    icon_pack: fas
-    link: mailto:sharon.owen12@nhs.net
+    text: Email
+    href: mailto:sharon.owen12@nhs.net
 ---
-<style>
-body {
-text-align: justify}
-</style>
+
+## About
 
 I work as a Research Technician within the OsKOR group reporting to Dr Karina Wright and providing
 technical support for the acquisition and processing of human tissues for multiple projects. Although
@@ -48,3 +36,14 @@ working with Dr Heidi Fuller on a GOSH and SPARKS funded project investigating t
 cells from different clinical severities of Spinal Muscular Atrophy patients. The aim of this work was
 to identify molecular differences between the different clinical types and to utilise these differences
 for more targeted treatment and/or as biomarkers to monitor treatment strategies.
+
+## Interests
+
+- Biology & pathology of musculoskeletal disorders, particularly in the intervertebral disc
+- Biomarker research for spinal cord injury patients
+- Disease mechanisms in spinal muscular atrophy
+
+## Education
+
+- **PhD in Research Biolog**, University College Chester (2004)
+- **BSc in Biochemistry**, Liverpool University (1997)

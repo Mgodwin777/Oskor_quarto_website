@@ -1,43 +1,37 @@
 ---
-title: "Paul Cool"
-draft: false
-role:
-bio: One sentence summary goes here.
-interests:
-  - Diagnostics
-  - Neoplasia
-  - Data science
-  - Genomics 
-  - Artificial intelligence
+title: Paul Cool
+subtitle: Principal Investigator
+group: Principal Investigators
+order: 2004
 email: paul.cool@nhs.net
-organizations:
-  - name: RJAH Orthopaedic hospital
-    url: 'https://www.rjah.nhs.uk/'
-education:
-  courses:
-    - course: 
-      institution: 
-      year: 
-    - course: 
-      institution: 
-      year:
-social:
+image: images/paul_cool.png
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
   - icon: envelope
-    icon_pack: fas
-    link: mailto:paul.cool@nhs.net
-  - icon: orcid
-    icon_pack: fab
-    link: 'https://orcid.org/0000-0002-4985-3085'
+    text: Email
+    href: mailto:paul.cool@nhs.net
+  - icon: person-badge
+    text: ORCID
+    href: https://orcid.org/0000-0002-4985-3085
   - icon: linkedin
-    icon_pack: fab
-    link: 'https://www.linkedin.com/in/paul-cool-4a884340/'
+    text: LinkedIn
+    href: https://www.linkedin.com/in/paul-cool-4a884340/
 ---
-<style>
-body {
-text-align: justify}
-</style>
+
+## About
 
 Following surgical training in Birmingham and orthopaedic training in Oswestry, Paul has been
 appointed as an orthopaedic surgeon at [the Robert Jones and Agnes Hunt Orthopaedic Hospital](https://www.rjah.nhs.uk/) in 2000. In addition, he is director of the histopathology
 laboratories, biobank for health and disease and genomic lead. Paul is past president of [the British Orthopaedic Oncology Society](https://www.boos.org.uk/), board member of the British
 Sarcoma Group and statistical advisor to the European Journal of Hand Surgery.
+
+## Interests
+
+- Diagnostics
+- Neoplasia
+- Data science
+- Genomics
+- Artificial intelligence

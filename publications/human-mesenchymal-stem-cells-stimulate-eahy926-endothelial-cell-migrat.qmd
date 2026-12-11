@@ -1,0 +1,26 @@
+---
+title: 'Human mesenchymal stem cells stimulate EaHy926 endothelial cell migration: combined proteomic and in vitro analysis of the influence of donor-donor variability'
+date: '2009-07-04'
+author:
+- Merlin N.M. Walter
+- Nupur Kohli
+- Neelam Khan
+- Triin Major
+- Heidi Fuller
+- Karina Wright
+- Jan-Herman Kuiper
+- William E.B. Johnson
+categories:
+- Journal article
+title-block-banner: false
+venue: Journal of Stem Cells and Regenerative Medicine
+description: Journal of Stem Cells and Regenerative Medicine
+---
+
+*Journal of Stem Cells and Regenerative Medicine*
+
+[DOI: 10.46582/jsrm.1101004](https://doi.org/10.46582/jsrm.1101004){.btn .btn-outline-primary .btn-sm} [PDF](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4498319/pdf/jsrm_11_18.pdf){.btn .btn-outline-primary .btn-sm}
+
+## Abstract
+
+Mesenchymal stem cells (MSCs) stimulate angiogenesis within a wound environment and this effect is mediated through paracrine interactions with the endothelial cells present. Here we report that human MSC-conditioned medium (n=3 donors) significantly increased EaHy-926 endothelial cell adhesion and cell migration, but that this stimulatory effect was markedly donor-dependent. MALDI-TOF/TOF mass spectrometry demonstrated that whilst collagen type I and fibronectin were secreted by all of the MSC cultures, the small leucine rich proteoglycan, decorin was secreted only by the MSC culture that was least effective upon EaHy-926 cells. These individual extracellular matrix components were then tested as culture substrata. EaHy-926 cell adherence was greatest on fibronectin-coated surfaces with least adherence on decorin-coated surfaces. Scratch wound assays were used to examine cell migration. EaHy-926 cell scratch wound closure was quickest on substrates of fibronectin and slowest on decorin. However, EaHy-926 cell migration was stimulated by the addition of MSC-conditioned medium irrespective of the types of culture substrates. These data suggest that whilst the MSC secretome may generally be considered angiogenic, the composition of the secretome is variable and this variation probably contributes to donor-donor differences in activity. Hence, screening and optimizing MSC secretomes will improve the clinical effectiveness of pro-angiogenic MSC-based therapies.

@@ -1,24 +1,25 @@
 ---
-title: "Morgan Godwin"
-draft: false
-role:
-bio: One sentence summary goes here.
-interests:
-  - Neuroscience
-  - Bioinformatics
-  - Regenerative Medicine
+title: Morgan Godwin
+subtitle: PhD Student
+group: PhD Students
+order: 9999
 email: m.j.godwin@keele.ac.uk
-organizations:
-  - name: Keele University
-    url: 'https://www.keele.ac.uk/pharmacy-bioengineering/'
-education:
-  courses:
-    - fill in later
-
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+  - icon: envelope
+    text: Email
+    href: mailto:m.j.godwin@keele.ac.uk
 ---
-<style>
-body {
-text-align: justify}
-</style>
 
-I am a first year student how has just began their PhD journey in The RJAH institue. 
+## About
+
+I am a first-year PhD student who has just begun my PhD journey at the RJAH Institute.
+
+## Interests
+
+- Neuroscience
+- Bioinformatics
+- Regenerative Medicine

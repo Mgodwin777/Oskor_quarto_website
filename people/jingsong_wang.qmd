@@ -1,38 +1,27 @@
 ---
-title: "Jingsong Wang"
-draft: false
-role: 
-bio: One sentence summary goes here.
-interests:
-  - Meniscus tissue engineering
-  - Cartilage repair
+title: Jingsong Wang
+subtitle: Alumnus
+group: Alumni
+order: 2004
 email: wjsworkmail@gmail.com
-organizations:
-  - name: Keele University
-    url: 'https://www.keele.ac.uk/pharmacy-bioengineering/'
-education:
-  courses:
-    - course: PhD in Cell and tissue engineering
-      institution: Keele University
-      year: 2021
-    - course: BSc and MSc in Clinical Medicine
-      institution: Dalian Medical University
-      year: 2009-2016
-social:
+image: images/jingsong_wang.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
   - icon: envelope
-    icon_pack: fas
-    link: mailto:wjsworkmail@gmail.com
-  - icon: orcid
-    icon_pack: fab
-    link: 'https://orcid.org/0000-0001-5002-2636'
+    text: Email
+    href: mailto:wjsworkmail@gmail.com
+  - icon: person-badge
+    text: ORCID
+    href: https://orcid.org/0000-0001-5002-2636
   - icon: linkedin
-    icon_pack: fab
-    link: 'https://www.linkedin.com/in/jingsong-wang-37822a178/'
+    text: LinkedIn
+    href: https://www.linkedin.com/in/jingsong-wang-37822a178/
 ---
-<style>
-body {
-text-align: justify}
-</style>
+
+## About
 
 I was awarded a MD in Clinical Medicine from Dalian Medical University in 2016.
 I got an PhD offer from Keele University in Cell and Tissue Engineering in 2017.
@@ -47,3 +36,13 @@ My research interests are meniscus injuries, focusing on:
 Beyond the lab work, I am also a big basketball fan.
 One of the reason I looked into meniscus repair is I injured my own meniscus twice while playing basketball.
 Now I am trying to cure myself!
+
+## Interests
+
+- Meniscus tissue engineering
+- Cartilage repair
+
+## Education
+
+- **PhD in Cell and tissue engineering**, Keele University (2021)
+- **BSc and MSc in Clinical Medicine**, Dalian Medical University (2009-2016)

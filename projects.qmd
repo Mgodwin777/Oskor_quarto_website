@@ -1,0 +1,14 @@
+---
+title: "Projects"
+description: "Current, completed and future research projects in OsKOR. Use the categories on the right to filter (e.g. *Current projects*)."
+page-layout: full
+listing:
+  contents: projects
+  type: grid
+  sort: "date desc"
+  categories: true
+  fields: [image, title, description, categories]
+  image-height: 200px
+  sort-ui: [title, date]
+  filter-ui: true
+---

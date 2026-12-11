@@ -1,0 +1,10 @@
+---
+title: Terumo BCT Quantum Cell Expansion System
+date: '2021-12-03'
+categories:
+- Assay
+- Tissue Culture
+image: terumo-bct-quantum-cell-expansion-system/featured.jpg
+---
+
+![](terumo-bct-quantum-cell-expansion-system/featured.jpg){.featured-img}

@@ -1,1 +1,50 @@
-/* css styles */
+/* ---- Home hero ---- */
+.hero {
+  margin: -1rem calc(50% - 50vw) 2.5rem;
+  padding: 6rem 1.5rem 5rem;
+  background: linear-gradient(rgba(0, 0, 0, .40), rgba(0, 0, 0, .40)), url("images/hero.jpg") center 35% / cover no-repeat;
+  color: #fff;
+  text-align: center;
+}
+.hero h1, .hero p { text-shadow: 0 1px 4px rgba(0,0,0,.6); }
+.hero h1 { color: #fff; font-size: clamp(1.9rem, 4vw, 2.9rem); margin: 0 auto 1rem; max-width: 900px; border: none; }
+.hero p  { font-size: 1.15rem; max-width: 760px; margin: 0 auto 1.8rem; text-align: center !important; }
+.hero .btn { margin: .25rem; text-shadow: none; }
+
+/* ---- Quick-link cards ---- */
+.quick-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; margin: 1.5rem 0 2.5rem; }
+.quick-links a { display: block; padding: 1.4rem; border: 1px solid #e3e8ee; border-radius: 12px; text-decoration: none; color: inherit; transition: box-shadow .15s, transform .15s; }
+.quick-links a:hover { box-shadow: 0 6px 20px rgba(0,0,0,.08); transform: translateY(-2px); }
+.quick-links .bi { font-size: 1.8rem; color: var(--bs-primary); }
+.quick-links h3 { margin: .5rem 0 .3rem !important; padding: 0 !important; font-size: 1.15rem; border: none; }
+.quick-links .anchorjs-link { display: none !important; } /* hide Quarto's hover "#" heading link inside cards */
+.quick-links p:empty { display: none; }
+.quick-links a > p { margin: 0; }
+.quick-links p { margin: 0; font-size: .95rem; color: #5a6675; }
+
+/* ---- Team grid ---- */
+.team-group { margin-top: 2.5rem; }
+#listing-pi .card-img-top, [id^="listing-"] .quarto-grid-item .card-img-top { }
+.team .quarto-grid-item .card-img-top img, .team .quarto-grid-item .listing-item-img-placeholder {
+  width: 140px !important; height: 140px !important; border-radius: 50%; object-fit: cover; margin: 1.2rem auto 0; display: block;
+}
+.team .quarto-grid-item .card-img-top { text-align: center; }
+.team .quarto-grid-item .card-body { text-align: center; }
+.team .quarto-grid-item .card-subtitle { color: #5a6675; font-size: .92rem; }
+/* no card borders/shadows */
+.team .quarto-grid-item.card, .team .quarto-grid-item .card-footer { border: none !important; box-shadow: none !important; background: transparent; }
+/* name turns grey + underlined when hovering over a person */
+.team .quarto-grid-item .card-title { transition: color .15s; }
+.team .quarto-grid-item:hover .card-title { color: #8a96a3; text-decoration: underline; text-underline-offset: 3px; }
+/* centre section headings and each group's row of people (even when a group has fewer than 4) */
+.team h2 { text-align: center; }
+.team .list.grid { display: flex !important; flex-wrap: wrap; justify-content: center; gap: 1.5rem; }
+.team .list.grid > * { flex: 0 0 calc(25% - 1.5rem); max-width: calc(25% - 1.5rem); }
+@media (max-width: 991px) { .team .list.grid > * { flex-basis: calc(33.33% - 1.5rem); max-width: calc(33.33% - 1.5rem); } }
+@media (max-width: 767px) { .team .list.grid > * { flex-basis: calc(50% - 1.5rem); max-width: calc(50% - 1.5rem); } }
+
+/* ---- Content ---- */
+.featured-img { max-height: 420px; width: 100%; object-fit: cover; border-radius: 10px; margin-bottom: 1.5rem; }
+main p { text-align: left; }
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
+.contact-grid iframe { width: 100%; height: 320px; border: 0; border-radius: 10px; }

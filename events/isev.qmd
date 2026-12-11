@@ -1,0 +1,73 @@
+---
+title: Extracellular vesicle events
+date: '2024-06-17'
+author:
+- Oksana Kehoe
+- Rebecca Davies
+- Anais Makos
+- Henry Barrett
+image: isev/featured.jpg
+---
+
+![](isev/featured.jpg){.featured-img}
+
+- [UKEV forum 2024](#ukev-2024)
+- [International Society of Extracellular Vesicles 2022](#isev-2022), [2023](#isev-2023) 
+- [EV consultation in Vietnam](#ev-cons-2022)
+<br><br>
+
+<h2 id="ukev-2024">UKEV forum 2024</h2>
+
+![](isev/ukev-24.png){width="80%"}
+
+
+Our group had the pleasure of participating in the UKEV Forum 2024, a premier event focused on extracellular vesicle
+(EV) research and innovation. The forum provided a fantastic opportunity to present our latest work, connect with
+leading companies, and explore exciting new technologies in the EV field.
+We showcased two posters, highlighting recent advancements in our research, which received great interest from the
+community. The event also offered a platform for valuable networking. We engaged with ONI, who performed some imaging
+for us, and nanoFCM, whose cutting-edge nanoparticle analysis technology we plan to implement in our work next year.
+
+<br><br>
+
+<h2 id="isev-2023">International Society of Extracellular Vesicles 2023</h2>
+
+![](isev/isev-2023.png){width="80%"}
+
+
+Ms Rebecca Davies recently attended the International Society for Extracellular Vesicle's Annual Meeting (ISEV2023) in Seattle, Washington, as part of her final year PhD on mesenchymal stromal cell extracellular vesicles (MSC EVs). Here, she got a chance to see the forefront of EV research, new EV technologies and discuss upcoming regulations with scientists in the field. She also presented my own work in the poster session, giving her a chance to discuss my PhD with like-minded scientists to gain their opinion and expertise. She said that "Overall, it was a valuable experience and one that will greatly enhance my approach to EV research."
+
+<br><br>
+
+<h2 id="isev-2022">International Society of Extracellular Vesicles 2022</h2>
+
+![](isev/group.jpg){width="80%"}
+
+
+In May 2022, Dr Oksana Kehoe and Becky Davies (3rd Year PhD student) attended the International
+Society for Extracellular Vesicles Annual Meeting (ISEV2022) at the [Centre des Congrès of Lyon, France](https://www.eventscribe.net/2022/ISEV2022/).
+
+The annual meeting offered an unparalleled opportunity to learn from, teach, and network with,
+leading and emerging experts in EV research.
+
+This event featured the best in vesicle science, covering all aspects of fundamental,
+translational, and clinical research, disseminating cutting-edge developments in EV research.
+ISEV2022 brought together scientists from academic, clinics, and industry, who have a common
+goal of understanding EVs and applying this knowledge for societal and economic benefit.
+
+Becky Davies is the winner of the ISEV2022 Scholarship and was selected for oral presentation with her abstract: 
+
+[Rebecca Davies, Mairead Hyland, Claire Mennan, Karina Wright, Mark Platt, Oksana Kehoe ‘The therapeutic effect of umbilical cord mesenchymal stromal cell extracellular vesicles in inflammatory arthritis](https://oskor.netlify.app/publication/the-therapeutic-effect-of-umbilical-cord-mesenchymal-stromal-cell-extracellular-vesicles-in-inflammatory-arthritis/). 
+
+![](isev/Fig1.jpg){width="60%"}
+
+
+![](isev/Fig2.jpg){width="60%"}
+
+
+<br><br>
+
+<h2 id="ev-cons-2022">EV consultation in Vietnam</h2>
+In summer 2022, a member of the OsKoR research team, Rebecca Davies, travelled to Hanoi, Vietnam where she acted as a consultant for [the Vinmec Healthcare System]('https://www.vinmec.com/en/'). Here, our knowledge of mesenchymal stromal cell extracellular vesicles (MSC EVs) was used to assist the Vinmec team on enrichment and characterisation of their GMP grade MSC EVs for future use in animal studies and clinical trials.
+
+![](isev/ev-cons.jpg){width="60%"}

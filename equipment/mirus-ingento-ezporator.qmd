@@ -1,0 +1,10 @@
+---
+title: Mirus Ingento Ezporator
+date: '2021-12-03'
+categories:
+- Assay
+- Tissue Culture
+image: mirus-ingento-ezporator/featured.jpg
+---
+
+![](mirus-ingento-ezporator/featured.jpg){.featured-img}

@@ -1,0 +1,25 @@
+---
+title: 'Characterisation of synovial fluid and infrapatellar fat pad derived mesenchymal stromal cells: The influence of tissue source and inflammatory stimulus'
+date: '2009-07-04'
+author:
+- John Garcia
+- Karina Wright
+- Sally Roberts
+- Jan Herman Kuiper
+- Chas Mangham
+- James Richardson
+- Claire Mennan
+categories:
+- Journal article
+title-block-banner: false
+venue: Scientific reports
+description: Scientific reports
+---
+
+*Scientific reports*
+
+[DOI: 10.1038/srep24295](https://doi.org/10.1038/srep24295){.btn .btn-outline-primary .btn-sm} [PDF](https://www.nature.com/articles/srep24295.pdf){.btn .btn-outline-primary .btn-sm}
+
+## Abstract
+
+The infrapatellar fat pad (FP) and synovial fluid (SF) in the knee serve as reservoirs of mesenchymal stromal cells (MSCs) with potential therapeutic benefit. We determined the influence of the donor on the phenotype of donor matched FP and SF derived MSCs and examined their immunogenic and immunomodulatory properties before and after stimulation with the pro-inflammatory cytokine interferon-gamma (IFN-γ). Both cell populations were positive for MSC markers CD73, CD90 and CD105 and displayed multipotency. FP-MSCs had a significantly faster proliferation rate than SF-MSCs. CD14 positivity was seen in both FP-MSCs and SF-MSCs and was positively correlated to donor age but only for SF-MSCs. Neither cell population was positive for the co-stimulatory markers CD40, CD80 and CD86, but both demonstrated increased levels of human leukocyte antigen-DR (HLA-DR) following IFN-γ stimulation. HLA-DR production was positively correlated with donor age for FP-MSCs but not SF-MSCs. The immunomodulatory molecule, HLA-G, was constitutively produced by both cell populations, unlike indoleamine 2, 3-dioxygenase which was only produced following IFN-γ stimulation. FP and SF are accessible cell sources which could be utilised in the treatment of cartilage injuries, either by transplantation following ex-vivo expansion or endogenous targeting and mobilisation of cells close to the site of injury.

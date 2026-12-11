@@ -1,27 +1,17 @@
 ---
-title: "Henry Barrett"
-draft: false
-role:
-bio: One sentence summary goes here.
-interests:
-  - Extracellular vesicles
-  - Cell therapy
-  - Autoimmune disorders
+title: Henry Barrett
+subtitle: PhD Student
+group: PhD Students
+order: 2016
 email: h.barrett@keele.ac.uk
-organizations:
-  - name: Keele University
-    url: 'https://www.keele.ac.uk/pharmacy-bioengineering/'
-education:
-  courses:
-    - course: 
-    - course: 
-    - course: 
-
+image: images/Henry_Barrett.png
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
 ---
-<style>
-body {
-text-align: justify}
-</style>
+
+## About
 
 I am a first year PhD student with Keele university. I am based at the Robert Jones and Agnes
 Hunt Orthopaedic hospital, Oswestry. My project aims to compare Treg-derived extracellular
@@ -33,3 +23,9 @@ efficacies of healthy and RA EVs will allow us to explore their therapeutic pote
 our approach to manufacturing for clinical use. Additionally, identifying differentially
 expressed vesicular factors could help improve our understanding of the mechanisms that underpin
 RA, potentially leading to improved diagnostics and tailoring of treatment regimes.
+
+## Interests
+
+- Extracellular vesicles
+- Cell therapy
+- Autoimmune disorders

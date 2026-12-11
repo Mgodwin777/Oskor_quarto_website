@@ -1,0 +1,11 @@
+---
+title: "Events"
+description: "Conferences, awards, outreach and other news from the group."
+page-layout: full
+listing:
+  contents: events
+  type: grid
+  sort: "date desc"
+  fields: [image, date, title, description]
+  image-height: 200px
+---

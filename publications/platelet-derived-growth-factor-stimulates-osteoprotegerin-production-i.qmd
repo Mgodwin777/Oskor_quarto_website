@@ -1,0 +1,22 @@
+---
+title: Platelet-derived growth factor stimulates osteoprotegerin production in osteoblastic cells
+date: '2008-09-22'
+author:
+- Helen McCarthy
+- John Williams
+- Michael Davie
+- Michael Marshall
+categories:
+- Journal article
+title-block-banner: false
+venue: Journal of cellular physiology
+description: Journal of cellular physiology
+---
+
+*Journal of cellular physiology*
+
+[DOI: 10.1002/jcp.21600](https://doi.org/10.1002/jcp.21600){.btn .btn-outline-primary .btn-sm} [PDF](https://pubmed.ncbi.nlm.nih.gov/18814141/){.btn .btn-outline-primary .btn-sm}
+
+## Abstract
+
+Osteoprotegerin (OPG) is a major regulator of osteoclastogenesis, bone resorption and vascular calcification. OPG is produced by various cell types including mesenchymally derived cells, in particular, osteoblastic cells. Here we show OPG production by osteoblastic cells was stimulated by platelet-derived growth factor (PDGF) in two human osteosarcoma cell lines (MG63, Saos-2), a mouse pre-osteoblastic cell line (MC3T3-E1) and human bone marrow stromal cells (hMSC) by 152%, 197%, 113% and 45% respectively over 24 h. OPG was measured in the cell culture medium by immunoassay. PDGF isoforms AA, BB and AB show similar stimulation of OPG production. Message for OPG was also increased similarly to the increased secretion into the culture medium. Using specific inhibitors of cell signalling we demonstrate that PDGF acts through the PDGF receptor, PKC, PI3K, ERK and P38 and not via NF-kB or JNK. The importance of PDGF in fracture healing suggests a role for OPG production in countering bone resorption during the early phase of this process.

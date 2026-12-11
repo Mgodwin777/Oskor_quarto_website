@@ -1,0 +1,19 @@
+---
+title: Autophosphorylation of cGMP-dependent protein kinases in rat spleen lymphocytes
+date: '2009-07-04'
+author:
+- Ostapchenko L.I
+- Oksana Kehoe
+- Kirpenko T
+categories:
+- Journal article
+title-block-banner: false
+venue: The Bulletin of Kiev University
+description: The Bulletin of Kiev University
+---
+
+*The Bulletin of Kiev University*
+
+## Abstract
+
+[Link](https://www.researchgate.net/publication/271839416_Autophosphorylation_of_cGMP-dependent_protein_kinases_in_rat_spleen_lymphocytes)

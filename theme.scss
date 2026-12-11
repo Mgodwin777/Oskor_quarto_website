@@ -1,0 +1,13 @@
+/*-- scss:defaults --*/
+$primary: #005EB8;          // NHS blue
+$secondary: #41B6E6;
+$navbar-bg: #ffffff;
+$navbar-fg: #1d2b3a;
+$navbar-hl: $primary;
+$footer-bg: #f3f6f9;
+$font-size-root: 17px;
+$headings-font-weight: 600;
+
+/*-- scss:rules --*/
+.navbar-logo { max-height: 46px !important; }
+.navbar { border-bottom: 1px solid #e5e9ef; }

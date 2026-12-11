@@ -1,11 +1,47 @@
 ---
-title: "Website_OSKOR"
+pagetitle: "OsKOR | Oswestry Keele Orthopaedic Research group"
+page-layout: full
+title-block-banner: false
+listing:
+  id: latest-news
+  contents:
+    - events
+    - posts
+  sort: "date desc"
+  type: grid
+  max-items: 3
+  grid-columns: 3
+  fields: [image, date, title, description]
+  image-height: 180px
+  feed: false
 ---
 
-This is a Quarto website.
+::: {.hero}
+# Oswestry Keele Orthopaedic Research group
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+Researching joint injury, osteoarthritis, inflammatory arthritis and spinal cord injury at the Robert Jones and Agnes Hunt Orthopaedic Hospital and Keele University.
 
-```{r}
-1 + 1
+[Meet the team](people.qmd){.btn .btn-light .btn-lg} [Our research](projects.qmd){.btn .btn-outline-light .btn-lg}
+:::
+
+## About the group
+
+The research group works in three main clinical areas treating patients with either joint injury or degeneration such as osteoarthritis, inflammatory arthritis or those with spinal problems in the [Robert Jones and Agnes Hunt Orthopaedic Hospital](https://www.rjah.nhs.uk/), Oswestry. Two departments here address problems in the spine: the [Centre for Spinal Disorders](https://www.rjah.nhs.uk/our-services/spinal-disorders/) (including back pain and spinal deformities) and the [Midlands Centre for Spinal Injuries](https://www.rjah.nhs.uk/our-services/spinal-injuries/).
+
+Funding has come from many sources, including the [MRC](https://www.ukri.org/councils/mrc/), [EPSRC](https://www.ukri.org/councils/epsrc/), [BBSRC](https://www.ukri.org/councils/bbsrc/), the [EU](https://research-and-innovation.ec.europa.eu/funding_en), the [Orthopaedic Institute](https://www.orthopaedic-institute.org/), the [RJAH Hospital Charity](https://www.rjah.nhs.uk/charity/) and several medical research charities including [Versus Arthritis](https://www.versusarthritis.org/).
+
+```{=html}
+<div class="quick-links">
+<a href="people.html"><i class="bi bi-people"></i><h3>Team</h3><p>Our PIs, researchers, students and alumni.</p></a>
+<a href="projects.html"><i class="bi bi-clipboard2-pulse"></i><h3>Projects</h3><p>Current, completed and future research projects.</p></a>
+<a href="publications.html"><i class="bi bi-journal-text"></i><h3>Publications</h3><p>Over 100 papers, reviews and book chapters.</p></a>
+<a href="equipment.html"><i class="bi bi-gear"></i><h3>Equipment</h3><p>Specialist facilities available to the group.</p></a>
+</div>
 ```
+
+## Latest news
+
+::: {#latest-news}
+:::
+
+[See all events →](events.qmd)

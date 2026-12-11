@@ -1,78 +1,37 @@
 ---
-# Display name
-title: "Gabriel Mateus Bernardo Harrington"
-
-# Is this the primary user of the site?
-
-draft: false
-# Role/position
-role:
-
-# Organizations/Affiliations
-organizations:
-- name: Keele University
-  url: "https://www.cardiff.ac.uk/people/view/2597971-bernardo-harrington-mateus-gabriel"
-
-# Short bio (displayed in user profile at end of posts)
-bio: My research interests include spinal cord injury, bioinformatics, statistical modelling and reproducible research.
-
-interests:
-- Prognostic modelling
-- Data Science
-- Programming
-- Reproducible Research
-- Spinal cord injury
-
-education:
-  courses:
-  - course: PhD in Regenerative Medicine
-    institution: Keele University
-    year: 2021
-  - course: BSc in Biological Sciences
-    institution: Lancaster University
-    year: 2016
-
-# Social/Academic Networking
-# For available icons, see: https://sourcethemes.com/academic/docs/page-builder/#icons
-#   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
-#   form "mailto:your-email@example.com" or "#contact" for contact widget.
-social:
-- icon: envelope
-  icon_pack: fas
-  link: mailto:g.m.bernardo.harrington@keele.ac.uk  # For a direct email link, use "mailto:test@example.org".
-- icon: twitter
-  icon_pack: fab
-  link: https://twitter.com/Hmateus4
-- icon: google-scholar
-  icon_pack: ai
-  link: https://scholar.google.co.uk/citations?user=sIwtMXoAAAAJ
-- icon: github
-  icon_pack: fab
-  link: https://github.com/H-Mateus
-- icon: linkedin
-  icon_pack: fab
-  link: https://www.linkedin.com/in/mateus-harrington-33657b68/
-- icon: orcid
-  icon_pack: fab
-  link: https://orcid.org/0000-0001-6075-3619
-# Link to a PDF of your resume/CV from the About widget.
-# To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
-# - icon: cv
-#   icon_pack: ai
-#   link: files/cv.pdf
-
-# Enter email to display Gravatar (if Gravatar enabled in Config)
-email: "g.m.bernardo.harrington@keele.ac.uk"
-
-# Highlight the author in author lists? (true/false)
-
-# Organizational groups that you belong to (for People widget)
-#   Set this to `[]` or comment out if you are not using People widget.
+title: Gabriel Mateus Bernardo Harrington
+subtitle: Alumnus
+group: Alumni
+order: 2006
+description: My research interests include spinal cord injury, bioinformatics, statistical modelling and reproducible research.
+email: g.m.bernardo.harrington@keele.ac.uk
+image: images/admin.png
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
+  - icon: envelope
+    text: Email
+    href: mailto:g.m.bernardo.harrington@keele.ac.uk
+  - icon: twitter-x
+    text: Twitter / X
+    href: https://twitter.com/Hmateus4
+  - icon: mortarboard
+    text: Google Scholar
+    href: https://scholar.google.co.uk/citations?user=sIwtMXoAAAAJ
+  - icon: github
+    text: GitHub
+    href: https://github.com/H-Mateus
+  - icon: linkedin
+    text: LinkedIn
+    href: https://www.linkedin.com/in/mateus-harrington-33657b68/
+  - icon: person-badge
+    text: ORCID
+    href: https://orcid.org/0000-0001-6075-3619
 ---
-<style>
-body {
-text-align: justify}
-</style>
+
+## About
 
 I am currently a Research Associate at [Cardiff Univeristy](https://www.cardiff.ac.uk/), working as a bioinformatician at the Cardiff Dementia Research Institute on Alzheimer's disease.
 
@@ -91,3 +50,16 @@ During my PhD I developed a new-found love of data science, reproducible researc
 
 I also made this website!
 The repository for the site can be found on [Github](https://github.com/H-Mateus/spinal-studies-rjah-site).
+
+## Interests
+
+- Prognostic modelling
+- Data Science
+- Programming
+- Reproducible Research
+- Spinal cord injury
+
+## Education
+
+- **PhD in Regenerative Medicine**, Keele University (2021)
+- **BSc in Biological Sciences**, Lancaster University (2016)

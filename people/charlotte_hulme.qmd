@@ -1,46 +1,30 @@
 ---
-title: "Charlotte Hulme"
-draft: false
-role:
-bio: One sentence summary goes here.
-interests:
-  - Osteoarthritis
-  - Chondrocyte Metabolism
-  - Spinal cord injury
-  - Proteomics
-  - Systems Biology
-  - Metabolomics
-  - Transcriptomics
+title: Charlotte Hulme
+subtitle: Principal Investigator
+group: Principal Investigators
+order: 2007
 email: charlotte.hulme@nhs.net
-organizations:
-  - name: Keele University
-    url: 'https://www.keele.ac.uk/pharmacy-bioengineering/'
-education:
-  courses:
-    - course: PhD Developmental Medicine
-      institution: University of Manchester 
-      year: 2015
-    - course: BSc in Biology 
-      institution: University of Manchester
-      year: 2011
-social:
+image: images/charlotte_hulme.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
   - icon: envelope
-    icon_pack: fas
-    link: mailto:charlotte.hulme@nhs.net
-  - icon: twitter
-    icon_pack: fab
-    link: 'https://twitter.com/CharlotteHulme6'
-  - icon: google-scholar
-    icon_pack: ai
-    link: 'https://scholar.google.co.uk/citations?user=TU3Q1l8AAAAJ'
+    text: Email
+    href: mailto:charlotte.hulme@nhs.net
+  - icon: twitter-x
+    text: Twitter / X
+    href: https://twitter.com/CharlotteHulme6
+  - icon: mortarboard
+    text: Google Scholar
+    href: https://scholar.google.co.uk/citations?user=TU3Q1l8AAAAJ
   - icon: linkedin
-    icon_pack: fab
-    link: 'https://www.linkedin.com/in/charlotte-hulme-27a08857/'
+    text: LinkedIn
+    href: https://www.linkedin.com/in/charlotte-hulme-27a08857/
 ---
-<style>
-body {
-text-align: justify}
-</style>
+
+## About
 
 I am a Lecturer in Regenerative Medicine at Keele University. My research group focuses on using
 ‘omics (transcriptomic, quantitative proteomics and metabolomics) and bioinformatics approaches
@@ -75,3 +59,18 @@ biomarkers that can be used to predict the outcome neurology of patients with sp
 year PhD student. I also supervise a first year PhD student who is looking at better
 understanding the science behind how bone marrow aspirate concentrate (BMAC) procedures work and
 also on stratifying patients for this treatment in the ankle (funded by the [Orthopaedic Institute](https://www.orthopaedic-institute.org/)).
+
+## Interests
+
+- Osteoarthritis
+- Chondrocyte Metabolism
+- Spinal cord injury
+- Proteomics
+- Systems Biology
+- Metabolomics
+- Transcriptomics
+
+## Education
+
+- **PhD Developmental Medicine**, University of Manchester (2015)
+- **BSc in Biology**, University of Manchester (2011)

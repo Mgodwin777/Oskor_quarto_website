@@ -1,27 +1,24 @@
 ---
-title: "Martyn Snow"
-draft: false
-role: 
-bio: One sentence summary goes here.
-interests:
-  - Surgery
-  - Knee and shoulder injury
+title: Martyn Snow
+subtitle: Principal Investigator
+group: Principal Investigators
+order: 2002
 email: martyn.snow@nhs.net
-organizations:
-  - name: RJAH Orthopaedic hospital
-    url: 'https://www.rjah.nhs.uk/'
-social:
+image: images/martyn_snow.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
   - icon: envelope
-    icon_pack: fas
-    link: mailto:martyn.snow@nhs.net
+    text: Email
+    href: mailto:martyn.snow@nhs.net
   - icon: linkedin
-    icon_pack: fab
-    link: 'https://uk.linkedin.com/in/martyn-snow-71794833'
+    text: LinkedIn
+    href: https://uk.linkedin.com/in/martyn-snow-71794833
 ---
-<style>
-body {
-text-align: justify}
-</style>
+
+## About
 
 I am a consultant knee and shoulder surgeon at [The Royal Orthopaedic Hospital](https://www.roh.nhs.uk/) in Birmingham and now [The RJAH Orthopaedic Hospital](https://www.rjah.nhs.uk/) in Oswestry, which are 2 of only 5 purely Orthopaedic Hospitals in the country.
 
@@ -34,3 +31,8 @@ I am an invited faculty member on courses and meetings across the globe, teachin
 I have particular expertise in cartilage repair and am a committee member of the International Cartilage Repair Society. I treat all aspects of cartilage injuries using the full spectrum of cartilage regeneration techniques including Osteochondral Allograft and Autologous Chondrocyte Implantation.
 
 Recently I was awarded a £2.4M MRC DPFS grant to develop (with myself and others in Oswestry) a new off-the-shelf chondrocyte therapy, which will be delivered across 3 specialist centres in a phaseI/II trial, due to commence in 2023.
+
+## Interests
+
+- Surgery
+- Knee and shoulder injury

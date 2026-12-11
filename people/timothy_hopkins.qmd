@@ -1,42 +1,27 @@
 ---
-title: "Timothy Hopkins"
-draft: false
-role:
-bio: One sentence summary goes here.
+title: Timothy Hopkins
+subtitle: Researcher
+group: Researchers
+order: 2006
 email: t.hopkins@keele.ac.uk
-organizations:
-  - name: Keele University
-    url: 'https://www.keele.ac.uk/pharmacy-bioengineering/'
-interests:
-  - Cell and tissue engineering
-  - in vitro modelling, organ-on-a-chip
-  - subchondral bone
-  - cartilage
-  - synovium
-  - osteoarthritis
-education:
-  courses:
-    - course: PhD in Cell and Tissue Engineering
-      institution: Keele University
-      year: 2020
-    - course: BSc in Biomedical Sciences
-      institution: University of Plymouth
-      year: 2015
-social:
+image: images/timothy_hopkins.jpg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
   - icon: envelope
-    icon_pack: fas
-    link: mailto:tim.hopkins@qmul.ac.uk
+    text: Email
+    href: mailto:tim.hopkins@qmul.ac.uk
   - icon: linkedin
-    icon_pack: fab
-    link: https://www.linkedin.com/in/hopkins20/
-  - icon: twitter
-    icon_pack: fab
-    link: 'https://twitter.com/DrTimHopkins'
+    text: LinkedIn
+    href: https://www.linkedin.com/in/hopkins20/
+  - icon: twitter-x
+    text: Twitter / X
+    href: https://twitter.com/DrTimHopkins
 ---
-<style>
-body {
-text-align: justify}
-</style>
+
+## About
 
 I am a cell and tissue engineer with an interest in the development of biomimetic, in-vitro models of musculoskeletal tissues.
 I am currently working as a postdoctoral research associate at Keele University.
@@ -57,3 +42,17 @@ We plan to develop early- and late-stage OA synovium-on-a-chip models by introdu
 Subsequently, we will use these models to assess the response of the synovium, at these disease stages, to biologically relevant disease and treatment stimuli.
 
 Now working at Queen Mary University of London - [Profile](https://www.sems.qmul.ac.uk/staff/tim.hopkins)
+
+## Interests
+
+- Cell and tissue engineering
+- in vitro modelling, organ-on-a-chip
+- subchondral bone
+- cartilage
+- synovium
+- osteoarthritis
+
+## Education
+
+- **PhD in Cell and Tissue Engineering**, Keele University (2020)
+- **BSc in Biomedical Sciences**, University of Plymouth (2015)

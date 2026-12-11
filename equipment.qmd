@@ -1,0 +1,12 @@
+---
+title: "Equipment"
+description: "Specialist equipment available to the group."
+page-layout: full
+listing:
+  contents: equipment
+  type: grid
+  sort: "title"
+  categories: true
+  fields: [image, title, description]
+  image-height: 220px
+---

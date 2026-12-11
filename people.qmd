@@ -1,7 +1,93 @@
 ---
-title: "Our Team"
+title: "Meet the Team"
+page-layout: full
 listing:
-  contents: people
-  type: grid
-  fields: [title, role, email]
+  - id: pi
+    contents: people
+    include: {group: "Principal Investigators"}
+    type: grid
+    sort: [order, title]
+    fields: [image, title, subtitle]
+    image-placeholder: images/placeholder-person.png
+    grid-columns: 4
+    sort-ui: false
+    filter-ui: false
+  - id: researchers
+    contents: people
+    include: {group: "Researchers"}
+    type: grid
+    sort: [order, title]
+    fields: [image, title, subtitle]
+    image-placeholder: images/placeholder-person.png
+    grid-columns: 4
+  - id: support
+    contents: people
+    include: {group: "Support team"}
+    type: grid
+    sort: [order, title]
+    fields: [image, title, subtitle]
+    image-placeholder: images/placeholder-person.png
+    grid-columns: 4
+  - id: phd
+    contents: people
+    include: {group: "PhD Students"}
+    type: grid
+    sort: [title]
+    fields: [image, title, subtitle]
+    image-placeholder: images/placeholder-person.png
+    grid-columns: 4
+  - id: mphil
+    contents: people
+    include: {group: "MPhil students"}
+    type: grid
+    sort: [title]
+    fields: [image, title, subtitle]
+    image-placeholder: images/placeholder-person.png
+    grid-columns: 4
+  - id: emeritus
+    contents: people
+    include: {group: "Emeritus"}
+    type: grid
+    sort: [title]
+    fields: [image, title, subtitle]
+    image-placeholder: images/placeholder-person.png
+    grid-columns: 4
+  - id: alumni
+    contents: people
+    include: {group: "Alumni"}
+    type: grid
+    sort: [title]
+    fields: [image, title, subtitle]
+    image-placeholder: images/placeholder-person.png
+    grid-columns: 4
 ---
+
+::: {.team}
+## Principal Investigators
+::: {#pi}
+:::
+
+## Researchers
+::: {#researchers}
+:::
+
+## Support Team
+::: {#support}
+:::
+
+## PhD Students
+::: {#phd}
+:::
+
+## MPhil Students
+::: {#mphil}
+:::
+
+## Emeritus
+::: {#emeritus}
+:::
+
+## Alumni
+::: {#alumni}
+:::
+:::

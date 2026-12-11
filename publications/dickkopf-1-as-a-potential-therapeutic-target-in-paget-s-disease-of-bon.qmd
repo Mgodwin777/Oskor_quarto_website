@@ -1,0 +1,20 @@
+---
+title: Dickkopf-1 as a potential therapeutic target in Paget's disease of bone
+date: '2009-07-04'
+author:
+- Helen McCarthy
+- Michael Marshall
+categories:
+- Journal article
+title-block-banner: false
+venue: Expert Opinion on Therapeutic Targets
+description: Expert Opinion on Therapeutic Targets
+---
+
+*Expert Opinion on Therapeutic Targets*
+
+[DOI: 10.1517/14728220903525720](https://doi.org/10.1517/14728220903525720){.btn .btn-outline-primary .btn-sm} [PDF](https://www.tandfonline.com/doi/abs/10.1517/14728220903525720?journalCode=iett20){.btn .btn-outline-primary .btn-sm}
+
+## Abstract
+
+Wnt signalling plays a role in maintaining healthy bone mass. Dickkopf-1 (DKK-1) is a soluble inhibitor of Wnt signalling and its excessive expression contributes to bone loss in rheumatoid arthritis and multiple myeloma. New therapeutics have been developed for treatment of these conditions that target DKK-1 expression. DKK-1 is elevated in serum of patients with Paget's disease of the bone (PDB) and evidence is accumulating for a role of DKK-1 in PDB.

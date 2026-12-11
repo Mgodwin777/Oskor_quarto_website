@@ -1,30 +1,21 @@
 ---
-title: "Hollie Wilkinson"
-draft: false
-role:
-bio: One sentence summary goes here.
-interests:
-  - Genetics
-  - Microbes
+title: Hollie Wilkinson
+subtitle: PhD Student
+group: PhD Students
+order: 2014
 email: h.wilkinson@keele.ac.uk
-organizations:
-  - name: Keele University
-    url: 'https://www.keele.ac.uk/pharmacy-bioengineering/'
-education:
-  courses:
-    - course: 
-    - course: 
-    - course: 
-social:
+image: images/Hollie_Wilkinson.png
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
   - icon: envelope
-    icon_pack: fas
-    link: mailto:h.wilkinson@keele.ac.uk
-
+    text: Email
+    href: mailto:h.wilkinson@keele.ac.uk
 ---
-<style>
-body {
-text-align: justify}
-</style>
+
+## About
 
 Hi, I’m Hollie a first year PhD student in the school of pharmacy and bioengineering at [The University of Keele](https://www.keele.ac.uk/). My research project is titled: ‘Artificial
 intelligence and genomic sequencing in the diagnosis of orthopaedic infection’. I will be using
@@ -38,3 +29,8 @@ clinic.
  love of genetics and how we can apply our knowledge in the clinical setting. I think the new
  ways we apply genetics to improve patient care and develop treatments will continue to improve
  the way we treat patients in the future.
+
+## Interests
+
+- Genetics
+- Microbes

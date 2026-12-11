@@ -1,29 +1,21 @@
 ---
-title: "Sally Roberts"
-draft: false
-role: 
-bio: One sentence summary goes here.
+title: Sally Roberts
+subtitle: Emeritus
+group: Emeritus
+order: 2009
 email: Sally.roberts4@nhs.net
-organizations:
-  - name: Keele University
-    url: 'https://www.keele.ac.uk/pharmacy-bioengineering/'
-education:
-  courses:
-    - course: PhD in something
-      institution: somewhere
-      year: sometime
-    - course: BSc in something
-      institution: somewhere
-      year: sometime
-social:
+image: images/sally_roberts.jpeg
+about:
+  template: trestles
+  image-shape: round
+  image-width: 14em
+  links:
   - icon: envelope
-    icon_pack: fas
-    link: mailto:Sally.roberts4@nhs.net
+    text: Email
+    href: mailto:Sally.roberts4@nhs.net
 ---
-<style>
-body {
-text-align: justify}
-</style>
+
+## About
 
 -   What you are working on?
 
@@ -32,3 +24,8 @@ I started work here doing my PhD on Articular Cartilage and its role in Osteoart
 -   Areas of interest/collaborations
 
 Previously worked extensively on the spine, intervertebral discs and back pain, particularly the basic science (cell biology, matrix components and organisation) of the disc in health and disease.
+
+## Education
+
+- **PhD in something**, somewhere (sometime)
+- **BSc in something**, somewhere (sometime)
